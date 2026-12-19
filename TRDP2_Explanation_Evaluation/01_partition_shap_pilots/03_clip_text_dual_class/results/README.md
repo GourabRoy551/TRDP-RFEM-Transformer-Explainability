@@ -2,7 +2,7 @@
 
 [Main table](bert_clip_ranking_comparison.csv) · [Browse all 108 plots](plots/) · [Detailed tables](tables/) · [Results index](../../../../docs/results.md)
 
-These are the same 20 examples as in the BERT dual-class run. I compared the order of the words because logits and prompt similarities have different scales.
+These are the same 20 examples as in the BERT dual-class run. We compared the order of the words because logits and prompt similarities have different scales.
 
 ![CLIP text](plots/overview/bert_clip_ranking_comparison_matrix.png)
 

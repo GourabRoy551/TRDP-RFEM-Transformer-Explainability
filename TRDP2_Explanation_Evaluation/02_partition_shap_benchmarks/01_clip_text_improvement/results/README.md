@@ -2,7 +2,7 @@
 
 [Main table](part7_final_comparison/final_model_performance.csv) · [Browse all 48 plots](plots/) · [Detailed tables](tables/) · [Results index](../../../../docs/results.md)
 
-I used the same 500 held-out reviews for the zero-shot prompts, the linear head and BERT. The seven numbered plot directories follow the order of the study.
+We used the same 500 held-out reviews for the zero-shot prompts, the linear head and BERT. The seven numbered plot directories follow the order of the study.
 
 ![CLIP text design](plots/part7_final_comparison/final_model_performance.png)
 

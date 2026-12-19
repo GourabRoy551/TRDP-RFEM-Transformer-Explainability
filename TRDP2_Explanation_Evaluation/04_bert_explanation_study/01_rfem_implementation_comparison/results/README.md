@@ -2,7 +2,7 @@
 
 [Main table](summary.csv) · [Browse all 11 plots](plots/) · [Detailed tables](tables/) · [Results index](../../../../docs/results.md)
 
-Here I fixed K at zero and compared the two implementations on the same tokens. The full set covers S1 to S10.
+We fixed K at zero and compared the two implementations on the same tokens. The full set covers S1 to S10.
 
 ![Two RFEM implementations](plots/S9_side_by_side.png)
 

@@ -1,6 +1,6 @@
 # BERT embeddings and attention
 
-I traced the input embeddings and then looked inside the attention block. A large attention weight can multiply a small value vector. The norm-weighted ranking measures the size of the transformed contribution after combining heads.
+We traced the input embeddings and then looked inside the attention block. A large attention weight can multiply a small value vector. The norm-weighted ranking measures the size of the transformed contribution after combining heads.
 
 | Step | Analysis |
 |---|---|

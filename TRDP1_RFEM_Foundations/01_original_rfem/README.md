@@ -10,6 +10,6 @@ We started with ten short reviews and ten images. For each encoder we followed a
 
 [Ten sentences](data/sentences.csv) · [Image identifiers](data/image_manifest.csv) · [Unweighted notebook](../notebooks/bert_unweighted_rfem_examples.ipynb)
 
-The BERT script gives each surviving entry a value of one. Both CLIP scripts keep the original value. I kept all three files unchanged so the second semester’s regression tests can compare them byte for byte.
+The BERT script gives each surviving entry a value of one. Both CLIP scripts keep the original value. We kept all three files unchanged so the second semester’s regression tests can compare them byte for byte.
 
 [How to run the scripts](../../docs/reproducibility.md#trdp-i) · [Implementation differences](../../docs/implementation_variants.md) · [TRDP I](../)

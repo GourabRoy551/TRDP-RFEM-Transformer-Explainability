@@ -6,6 +6,6 @@ We wanted to know whether the attention sinks visible in the ten reviews persist
 
 The [sampling script](code/make_10k_sst2_subset.py) creates the input to the [analysis](code/quantitative_sink_analysis.py). The analysis retains the rollout values that pass the filter. It compares last-layer attention, rollout and four RFEM thresholds and records 480,000 per-head measurements.
 
-The [separate AOPC configuration](configs/aopc_config_only.json) is the only file saved for that run. I have no completed scores for it. The [variants study](../05_bert_variants_faithfulness_10k/) has the completed perturbation results.
+For the separate AOPC run, we have the [configuration](configs/aopc_config_only.json) but no saved scores. The [variants study](../05_bert_variants_faithfulness_10k/) has the completed perturbation results.
 
 [Run instructions](../../docs/reproducibility.md#trdp-i) · [Windows launchers](scripts/) · [TRDP I](../)

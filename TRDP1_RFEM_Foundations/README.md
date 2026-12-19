@@ -22,6 +22,6 @@ Here is the original BERT threshold sweep for review S3. At K = 0 the filter kep
 
 Compare the [sink-aware sweep](02_sink_aware_rfem/results/bert/plots/S3_k_sweep.png), the [gradient-weighted sweep](03_gradient_weighted_rfem/results/bert/plots/S3_k_sweep.png) and the [later SHAP explanation](../TRDP2_Explanation_Evaluation/01_partition_shap_pilots/01_bert_margin/results/plots/S3/S3_SHAP_word_bar.png).
 
-The [five-example notebook](notebooks/bert_unweighted_rfem_examples.ipynb) averages the filtered heads equally. I kept it separate from the weighted scripts and cleared the embedded outputs for a smaller, readable notebook. The [implementation guide](../docs/implementation_variants.md) records the differences.
+The [five-example notebook](notebooks/bert_unweighted_rfem_examples.ipynb) averages the filtered heads equally. We kept it separate from the weighted scripts and cleared the embedded outputs for a smaller, readable notebook. The [implementation guide](../docs/implementation_variants.md) records the differences.
 
 Each [plot entry](plot_sources.csv) identifies the original PDF inside its ZIP. Earlier exports and selected figures from the presentation are in the [historical figure archive](https://github.com/GourabRoy551/TRDP-RFEM-Transformer-Explainability/releases/download/trdp1-results-v1/historical-figures.zip). These include repeated views of the same experiment.

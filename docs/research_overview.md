@@ -1,6 +1,6 @@
 # One review across two semesters
 
-I used sentence S3 to check what each method was actually telling me.
+We used sentence S3 to see how each method explained the same prediction.
 
 > It's a bit slow at times but the performances are outstanding.
 
@@ -28,8 +28,8 @@ RFEM reports nonnegative relevance. The SHAP bars show signed contributions to a
 
 ## 3. What changes when a word is hidden?
 
-We first measured what happened when we changed token positions on [10,000 SST-2 training rows](../TRDP1_RFEM_Foundations/05_bert_variants_faithfulness_10k/). In the second semester I repeated the broader comparison with whole words on [SST-2 validation and AG News test examples](../TRDP2_Explanation_Evaluation/04_bert_explanation_study/10_combined_evaluation/). I kept the original predicted class fixed so the score always referred to the same decision.
+We first measured what happened when we changed token positions on [10,000 SST-2 training rows](../TRDP1_RFEM_Foundations/05_bert_variants_faithfulness_10k/). In the second semester, we repeated the broader comparison with whole words on [SST-2 validation and AG News test examples](../TRDP2_Explanation_Evaluation/04_bert_explanation_study/10_combined_evaluation/). We kept the original predicted class fixed so the score always referred to the same decision.
 
-The [CLIP vision study](../TRDP2_Explanation_Evaluation/02_partition_shap_benchmarks/03_clip_vision_coco_500/) asks a different question about similarity to the original image embedding. I kept its patch results separate from the classification tables.
+The [CLIP vision study](../TRDP2_Explanation_Evaluation/02_partition_shap_benchmarks/03_clip_vision_coco_500/) asks a different question about similarity to the original image embedding. We kept its patch results separate from the classification tables.
 
 [Research index](experiment_index.md) · [Measurement details](evaluation_metrics.md) · [Project home](../)

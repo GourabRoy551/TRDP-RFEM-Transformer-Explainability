@@ -4,7 +4,7 @@
 
 ## TRDP I · RFEM foundations
 
-I rendered 188 previews from the saved PDF figures. The ten ZIPs contain 5,245 original single-page figures, 25 measurement tables and two completed-run configurations. Counts include earlier exports and repeated views. The [plot source table](../TRDP1_RFEM_Foundations/plot_sources.csv) connects each preview to its source and SHA-256 digest.
+We rendered 188 previews from the saved PDF figures. The ten ZIPs contain 5,245 original single-page figures, 25 measurement tables and two completed-run configurations. Counts include earlier exports and repeated views. The [plot source table](../TRDP1_RFEM_Foundations/plot_sources.csv) connects each preview to its source and SHA-256 digest.
 
 | Gallery | Previews | Original files | Download |
 |---|---:|---:|---|
@@ -21,7 +21,7 @@ I rendered 188 previews from the saved PDF figures. The ten ZIPs contain 5,245 o
 
 [Search the file index](https://github.com/GourabRoy551/TRDP-RFEM-Transformer-Explainability/releases/download/trdp1-results-v1/file-index.csv) · [Verify the downloads](trdp1-results-sha256.txt) · [Download checksums](https://github.com/GourabRoy551/TRDP-RFEM-Transformer-Explainability/releases/download/trdp1-results-v1/SHA256SUMS.txt)
 
-The historical archive preserves the earlier folder names. In particular, `figs_pdf_clip_eos` contains saved figures without a separate surviving pipeline script. I kept these apart from the seven main sets of visualizations. The two configurations use project-relative paths.
+The historical archive preserves the earlier folder names. In particular, `figs_pdf_clip_eos` contains saved figures without a separate surviving pipeline script. We kept these apart from the seven main sets of visualizations. The two configurations use project-relative paths.
 
 ## TRDP II · Explanation evaluation
 

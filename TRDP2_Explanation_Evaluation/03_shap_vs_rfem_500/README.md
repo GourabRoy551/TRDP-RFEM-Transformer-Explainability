@@ -1,6 +1,6 @@
 # Comparing Partition SHAP with RFEM
 
-I kept the examples and the evaluation code fixed so each comparison could be paired by sentence or image. The original implementation uses slightly different filters for the three encoders. The [baseline specification](SPEC_LOCK.md) records those differences. The [BERT sensitivity test](SPEC_AMENDMENT_01.md) is a separate analysis.
+We kept the examples and the evaluation code fixed so each comparison could be paired by sentence or image. The original implementation uses slightly different filters for the three encoders. The [baseline specification](SPEC_LOCK.md) records those differences. The [BERT sensitivity test](SPEC_AMENDMENT_01.md) is a separate analysis.
 
 | Implementation | Readout |
 |---|---|

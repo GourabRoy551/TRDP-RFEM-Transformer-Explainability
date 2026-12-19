@@ -1,6 +1,6 @@
 # Partition SHAP pilots
 
-I started with ten sentences so I could read every explanation. The next step was to explain each class separately, then repeat the same comparison with CLIP. The image pilot uses a different target.
+We started with ten sentences so we could read every explanation. The next step was to explain each class separately, then repeat the same comparison with CLIP. The image pilot uses a different target.
 
 | Experiment | What changes |
 |---|---|

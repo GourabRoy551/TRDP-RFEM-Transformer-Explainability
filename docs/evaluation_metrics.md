@@ -1,4 +1,4 @@
-# How I evaluated the explanations
+# How we evaluated the explanations
 
 ## TRDP I measurements
 
@@ -8,7 +8,7 @@
 
 ## BERT insertion and deletion
 
-I fix the class to the one BERT predicted on the original input. For deletion I mask words from the top of a ranking downwards. For insertion I start with eligible words masked and restore them in the same order. A word with several WordPieces is changed as one unit. Punctuation and special tokens stay outside the ranking.
+We fix the class to the one BERT predicted on the original input. For deletion, we mask words from the top of a ranking downwards. For insertion, we start with eligible words masked and restore them in the same order. A word with several WordPieces is changed as one unit. Punctuation and special tokens stay outside the ranking.
 
 | Quantity | Interpretation |
 |---|---|
@@ -20,9 +20,9 @@ The combined tables include the number of usable rankings per method. Empty or c
 
 ## Partition SHAP on text
 
-I checked whether the base value plus the contributions reconstructs each output. This is an additivity check. It does not tell us whether the highest-ranked words are the most influential under a different intervention.
+We checked whether the base value plus the contributions reconstructs each output. This is an additivity check. It does not tell us whether the highest-ranked words are the most influential under a different intervention.
 
-The 500-sentence experiment explains NEG, POS and their difference. BERT produces logits. Zero-shot CLIP produces cosine similarities to prompt prototypes. I compare rankings across models because the units differ.
+The 500-sentence experiment explains NEG, POS and their difference. BERT produces logits. Zero-shot CLIP produces cosine similarities to prompt prototypes. We compare rankings across models because the units differ.
 
 - **Comprehensiveness** measures the drop after removing the top-ranked words.
 - **Sufficiency** measures the gap after keeping only those words. Smaller is better.
@@ -33,7 +33,7 @@ The [text metric settings](../TRDP2_Explanation_Evaluation/02_partition_shap_ben
 
 ## CLIP vision
 
-The target is the cosine similarity between the original and perturbed image embeddings. The 224 by 224 crop has 49 patches. Deletion replaces patches with blur and insertion restores the original content. Pointing accuracy asks whether the strongest patch points inside a target box. I keep strict and 15-pixel-tolerance results separate.
+The target is the cosine similarity between the original and perturbed image embeddings. The 224 by 224 crop has 49 patches. Deletion replaces patches with blur and insertion restores the original content. Pointing accuracy asks whether the strongest patch points inside a target box. We keep strict and 15-pixel-tolerance results separate.
 
 ## Text mosaics
 

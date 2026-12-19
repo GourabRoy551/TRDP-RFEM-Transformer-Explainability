@@ -2,7 +2,7 @@
 
 [Main table](summary_by_k.csv) · [Browse all 26 plots](plots/) · [Detailed tables](tables/) · [Results index](../../../../docs/results.md)
 
-I read the scores from the end-of-text token. The diagnostic plots show how much attention stays on the beginning-of-text token and how often the word map is empty.
+We read the scores from the end-of-text token. The diagnostic plots show how much attention stays on the beginning-of-text token and how often the word map is empty.
 
 ![CLIP text RFEM](plots/overview/fig1_metric_by_k.png)
 

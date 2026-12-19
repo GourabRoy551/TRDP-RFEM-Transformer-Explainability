@@ -8,7 +8,7 @@ The two quantitative projects used the same stratified sample of 10,000 SST-2 tr
 
 ## TRDP II inputs
 
-The same sentence can appear in more than one study. The 500-sentence benchmark is a subset of SST-2 development data. The later BERT study uses the full validation split, so I do not count these as independent datasets.
+The same sentence can appear in more than one study. The 500-sentence benchmark is a subset of SST-2 development data. The later BERT study uses the full validation split, so we do not count these as independent datasets.
 
 | Study | Input | What is in this repository |
 |---|---|---|

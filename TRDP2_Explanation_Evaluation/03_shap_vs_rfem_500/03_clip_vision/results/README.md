@@ -2,7 +2,7 @@
 
 [Main table](summary_by_k.csv) · [Browse all 15 plots](plots/) · [Detailed tables](tables/) · [Results index](../../../../docs/results.md)
 
-I used the same 49-patch layout and image crops as in the SHAP comparison. The overlays show where the patch scores fall for individual images.
+We used the same 49-patch layout and image crops as in the SHAP comparison. The overlays show where the patch scores fall for individual images.
 
 ![CLIP vision RFEM](plots/overview/fig1_mean_deletion_insertion_curves.png)
 

@@ -1,6 +1,6 @@
 # Environment
 
-I ran the later experiments on Windows with Python 3.11 in a Conda environment called `rfem`. The [recorded environment](../TRDP2_Explanation_Evaluation/03_shap_vs_rfem_500/ENVIRONMENT.json) gives the PyTorch build, model checks and library versions for the paired benchmark. The pilots were developed separately, so I kept the original requirement files with their experiments.
+We ran the later experiments on Windows with Python 3.11 in a Conda environment called `rfem`. The [recorded environment](../TRDP2_Explanation_Evaluation/03_shap_vs_rfem_500/ENVIRONMENT.json) gives the PyTorch build, model checks and library versions for the paired benchmark. The pilots were developed separately, so we kept the original requirement files with their experiments.
 
 ## Reading the results
 

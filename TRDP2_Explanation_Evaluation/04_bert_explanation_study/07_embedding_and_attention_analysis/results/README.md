@@ -2,7 +2,7 @@
 
 [Main table](D_summary_both.csv) · [Browse all 8 plots](plots/) · [Detailed tables](tables/) · [Results index](../../../../docs/results.md)
 
-I compared the attention weights with the size of the transformed value contributions. S9 is a movie review and D1 is a news article.
+We compared the attention weights with the size of the transformed value contributions. S9 is a movie review and D1 is a news article.
 
 ![Embeddings and attention](plots/FINAL_C_S9_D1_weight_vs_norm.png)
 

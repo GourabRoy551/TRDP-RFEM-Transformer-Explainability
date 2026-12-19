@@ -1,6 +1,6 @@
 # Why does RFEM behave differently on BERT?
 
-I started with two implementations on ten sentences. The differences in the word rankings led me to test the threshold statistics, then to look at the attention values and the vectors being passed between tokens.
+We started with two implementations on ten sentences. The differences in the word rankings led us to test the threshold statistics, then to look at the attention values and the vectors being passed between tokens.
 
 | Study | Question |
 |---|---|

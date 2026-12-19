@@ -1,6 +1,6 @@
 # How we computed RFEM
 
-The first check I use is [sentence S3](../TRDP1_RFEM_Foundations/01_original_rfem/results/bert/). I can follow a single attention head, inspect its histogram, see which entries pass the threshold and then compare the four final word rankings.
+We start with [sentence S3](../TRDP1_RFEM_Foundations/01_original_rfem/results/bert/). We can follow a single attention head, inspect its histogram, see which entries pass the threshold and then compare the four final word rankings.
 
 ## 1. Follow each head through the layers
 

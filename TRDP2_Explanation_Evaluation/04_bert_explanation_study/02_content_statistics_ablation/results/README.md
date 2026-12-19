@@ -2,7 +2,7 @@
 
 [Main table](summary_by_sentence_and_k.csv) · [Browse all 21 plots](plots/) · [Detailed tables](tables/) · [Results index](../../../../docs/results.md)
 
-For this comparison I changed which cells contribute to the mean and standard deviation. The rest of the implementation stays fixed.
+For this comparison, we changed which cells contribute to the mean and standard deviation. The rest of the implementation stays fixed.
 
 ![Content statistics](plots/S9_original_vs_content_stats.png)
 

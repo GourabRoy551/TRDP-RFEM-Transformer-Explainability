@@ -68,7 +68,7 @@ cd ../clip_vision_shap_faithfulness_metrics
 python -B -m pytest -q tests/test_vision_metrics.py
 ```
 
-The RFEM suite includes a bit-for-bit CPU comparison. Use the default CPU thread settings for the reference run. Forcing both `OMP_NUM_THREADS` and `MKL_NUM_THREADS` to 1 changed the last bits of the two vision rollouts on my machine. The per-stage tests also check numerical tolerances. The full test directories contain additional checks that require original files, images, model weights, checkpoints or completed runs. Run each project's tests separately because several projects use the same local module names.
+The RFEM suite includes a bit-for-bit CPU comparison. Use the default CPU thread settings for the reference run. Forcing both `OMP_NUM_THREADS` and `MKL_NUM_THREADS` to 1 changed the last bits of the two vision rollouts on our test machine. The per-stage tests also check numerical tolerances. The full test directories contain additional checks that require original files, images, model weights, checkpoints or completed runs. Run each project's tests separately because several projects use the same local module names.
 
 ## 4. TRDP II run order
 

@@ -2,7 +2,7 @@
 
 [Main table](faithfulness_summary.csv) · [Browse all 11 plots](plots/) · [Detailed tables](tables/) · [Results index](../../../../docs/results.md)
 
-I tested whether changing the statistics improved what happened when I masked or retained the top-ranked words.
+We compared how much the prediction changed when we masked or kept the top-ranked words under each thresholding rule.
 
 ![Special-token ablation](plots/faithfulness_summary.png)
 

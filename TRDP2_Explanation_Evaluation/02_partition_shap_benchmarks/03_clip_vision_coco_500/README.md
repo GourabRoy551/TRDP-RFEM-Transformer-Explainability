@@ -1,6 +1,6 @@
 # CLIP vision on 500 COCO images
 
-I kept the same embedding target and patch geometry as the image pilot. The [dataset manifest](data/dataset_manifest.csv) describes the 5,000 candidates. Only the records in [images.csv](data/images.csv) are evaluated.
+We kept the same embedding target and patch geometry as the image pilot. The [dataset manifest](data/dataset_manifest.csv) describes the 5,000 candidates. Only the records in [images.csv](data/images.csv) are evaluated.
 
 - [Dataset preparation](dataset_preparation/) selects and validates the input images.
 - [Annotation review](annotation_review/) keeps the box coordinates, validation code and review notebook.

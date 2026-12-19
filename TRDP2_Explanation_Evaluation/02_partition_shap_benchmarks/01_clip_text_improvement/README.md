@@ -1,6 +1,6 @@
 # Choosing the CLIP text setup
 
-I wanted to separate the effect of the sentiment classifier from the effect of the explanation method. CLIP stays frozen throughout. Only the linear head in part 4 is trained.
+We wanted to separate the effect of the sentiment classifier from the effect of the explanation method. CLIP stays frozen throughout. Only the linear head in part 4 is trained.
 
 | Part | Question | Entry point |
 |---|---|---|

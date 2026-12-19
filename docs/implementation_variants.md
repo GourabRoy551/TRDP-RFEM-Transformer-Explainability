@@ -17,7 +17,7 @@ For gradient weighting we multiply positive class gradients by raw attention, av
 
 ## Connecting the two semesters
 
-I kept the three original scripts byte-for-byte identical to the [frozen copies](../TRDP2_Explanation_Evaluation/03_shap_vs_rfem_500/references/trdp1_snapshot/) checked in the second semester. The [paired BERT benchmark](../TRDP2_Explanation_Evaluation/03_shap_vs_rfem_500/01_bert/) also measures a value-preserving alternative separately.
+We kept the three original scripts byte-for-byte identical to the [frozen copies](../TRDP2_Explanation_Evaluation/03_shap_vs_rfem_500/references/trdp1_snapshot/) checked in the second semester. The [paired BERT benchmark](../TRDP2_Explanation_Evaluation/03_shap_vs_rfem_500/01_bert/) also measures a value-preserving alternative separately.
 
 The TRDP I sink-aware BERT pilot changes both the statistics and the retained values. The [later content-statistics experiment](../TRDP2_Explanation_Evaluation/04_bert_explanation_study/02_content_statistics_ablation/) uses a content-to-content block and holds the filtering rule fixed. The two comparisons answer different questions.
 
