@@ -1,0 +1,19 @@
+operation,x,y,label
+LN2,5,11.7,"Undo output LayerNorm
+mean/variance detached"
+split_ffn,5,10.5,"Residual split: FFN output + u
+normalize each returned input"
+ffn,5,9.2,"FFN backward
+Linear out -> GELU -> Linear in"
+merge_u,5,8.0,Add FFN and skip relevance at u
+LN1,5,6.9,"Undo attention LayerNorm
+mean/variance detached"
+split_att,5,5.8,Residual split: attention output + h
+attn,5,4.5,"Attention backward
+Output projection -> merge heads
+-> probs x V"
+qk,5,3.1,"Softmax -> QK transpose; V path
+Softmax max / denominator detached"
+merge_h,5,1.5,"Stack Q/K/V relevance
+-> joint projection rule
+Add attention + skip at h"

@@ -4,4 +4,4 @@ A word can raise both class logits. I therefore started with their difference. A
 
 In the [prepared workspace](../../../docs/reproducibility.md), open `bert_shap/`. Run `run_qualitative_shap.bat`. The ten inputs are in [sentences.csv](data/sentences.csv).
 
-[Saved numerical results](results/)
+[Browse the plots, tables and full downloads](results/)

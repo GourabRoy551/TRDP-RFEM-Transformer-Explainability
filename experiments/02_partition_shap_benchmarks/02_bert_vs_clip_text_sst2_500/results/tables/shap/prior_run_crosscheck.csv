@@ -1,0 +1,3 @@
+model,prior_file,available,sentences_compared,identical_predictions,max_abs_margin_difference
+bert,D:\ALL_Uni_Documents\UB\Courses\TRDP2\clip_text_shap_improved\outputs\part7_final_comparison\values\bert_sentence_results.csv,True,500,500,1.1354684829711914e-05
+clip,D:\ALL_Uni_Documents\UB\Courses\TRDP2\clip_text_shap_improved\outputs\part6_full_evaluation\values\sentence_results.csv,True,500,500,7.152557373046875e-07

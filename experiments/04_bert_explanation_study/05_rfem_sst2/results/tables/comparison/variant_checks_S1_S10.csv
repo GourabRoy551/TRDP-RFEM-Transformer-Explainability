@@ -1,0 +1,11 @@
+sentence,V0_equals_original_pipeline,rollout_variant_equals_original,V3_vs_Meghna_max_abs_diff,V3_same_word_ranking_as_Meghna
+S1,True,True,2.9802322387695312e-08,True
+S2,True,True,1.4901161193847656e-08,True
+S3,True,True,2.9802322387695312e-08,True
+S4,True,True,2.9802322387695312e-08,True
+S5,True,True,4.470348358154297e-08,True
+S6,True,True,0.0,True
+S7,True,True,7.450580596923828e-08,True
+S8,True,True,4.470348358154297e-08,True
+S9,True,True,5.960464477539063e-08,True
+S10,True,True,4.470348358154297e-08,True

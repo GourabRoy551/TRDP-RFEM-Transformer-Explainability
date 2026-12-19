@@ -9,4 +9,4 @@ The combined tables for both datasets are [here](../10_combined_evaluation/resul
 
 In the [prepared workspace](../../../docs/reproducibility.md), open `RFEM_BERT_explanation_study/bert_rfem_agnews/`. Open the two notebooks in their numbered subfolders using the rfem kernel.
 
-[Saved numerical results](results/)
+[Browse the plots, tables and full downloads](results/)

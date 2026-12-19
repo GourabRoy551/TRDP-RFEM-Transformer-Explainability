@@ -22,6 +22,14 @@ The score is **insertion AUC minus deletion AUC**. I kept the original predicted
 
 These are method-level means under the BERT `[MASK]` protocol. On SST-2, some rankings were empty or constant, or had only one eligible word. Our RFEM had 849 usable cases out of 872, compared with 870 for Kernel SHAP. All ten methods used the same 1,000 AG News texts. The [full tables and paired comparisons](experiments/04_bert_explanation_study/10_combined_evaluation/) give the counts and uncertainty for each comparison.
 
+## Browse the plots
+
+![Insertion AUC minus deletion AUC for BERT on SST-2 and AG News](experiments/04_bert_explanation_study/10_combined_evaluation/results/plots/R1_main_delta.png)
+
+I kept the plots next to the tables for each study. The [results index](docs/results.md) links to the word-level explanations, attention matrices, patch heatmaps and evaluation curves. To follow one example, open [S9 on SST-2](experiments/04_bert_explanation_study/05_rfem_sst2/results/plots/our_rfem/S9/) or [D1 on AG News](experiments/04_bert_explanation_study/06_rfem_agnews/results/plots/our_rfem/D1/).
+
+The [full results release](https://github.com/GourabRoy551/TRDP2-RFEM-Text-Explainability/releases/tag/results-v1) has the per-example outputs, intermediate arrays and full-resolution plots. The [COCO index](experiments/02_partition_shap_benchmarks/03_clip_vision_coco_500/results/coco_index.csv) tells you which download contains each image ID.
+
 ## Where to start
 
 If you're here for RFEM on BERT, I would start with [the two implementations](experiments/04_bert_explanation_study/01_rfem_implementation_comparison/) and then open [the SST-2 notebooks](experiments/04_bert_explanation_study/05_rfem_sst2/notebooks/).

@@ -1,0 +1,17 @@
+class_name,prompt_index,prompt,cosine_to_prototype
+NEG,1,This is a negative review.,0.9618626236915588
+NEG,2,This movie is terrible.,0.9747047424316406
+NEG,3,The film was disappointing.,0.9805302619934082
+NEG,4,The reviewer disliked the film.,0.9676147103309631
+NEG,5,This film left a bad impression.,0.9851888418197632
+NEG,6,The overall judgement is negative.,0.931522011756897
+NEG,7,This was an unenjoyable experience.,0.9519627094268799
+NEG,8,I would not recommend this film.,0.9805072546005249
+POS,1,This is a positive review.,0.9641499519348145
+POS,2,This movie is excellent.,0.9701937437057495
+POS,3,The film was satisfying.,0.979048490524292
+POS,4,The reviewer liked the film.,0.962472677230835
+POS,5,This film left a good impression.,0.9875191450119019
+POS,6,The overall judgement is positive.,0.9344976544380188
+POS,7,This was an enjoyable experience.,0.9515690803527832
+POS,8,I would recommend this film.,0.9764732122421265

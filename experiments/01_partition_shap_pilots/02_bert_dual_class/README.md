@@ -4,4 +4,4 @@ The same masked sentence is scored for both classes. Subtracting the negative at
 
 In the [prepared workspace](../../../docs/reproducibility.md), open `bert_shap/dual_class_bert/`. Run `run_dual_class_shap.bat` after the margin pilot.
 
-[Saved numerical results](results/)
+[Browse the plots, tables and full downloads](results/)

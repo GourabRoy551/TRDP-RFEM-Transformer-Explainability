@@ -24,4 +24,4 @@ The paths below are relative to the prepared working directory.
 
 ## Checkpoints
 
-The text checkpoints are `textattack/bert-base-uncased-SST-2` and `textattack/bert-base-uncased-ag-news`. The two CLIP encoders come from `openai/clip-vit-base-patch32`. Most benchmark scripts load from the local Hugging Face cache. Raw image collections, model weights, training caches and per-example activation tensors are excluded.
+The text checkpoints are `textattack/bert-base-uncased-SST-2` and `textattack/bert-base-uncased-ag-news`. The two CLIP encoders come from `openai/clip-vit-base-patch32`. Most benchmark scripts load from the local Hugging Face cache. The [results release](results.md) includes the saved per-example arrays. Raw image collections, model weights and training caches are excluded.

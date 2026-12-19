@@ -1,0 +1,121 @@
+variant,sentence_id,k,retained_words,content_words,top3_words,all_retained_words
+ours,S1,0.0,5,11,"the, and, a","the (1.00), and (0.70), a (0.53), of (0.42), portrait (0.28)"
+ours_fixed,S1,0.0,9,11,"the, and, resilience","the (1.00), and (0.86), resilience (0.85), a (0.78), of (0.59), is (0.58), portrait (0.55), beautiful (0.31), film (0.30)"
+meghna,S1,0.0,3,11,"film, and, beautiful","film (1.00), and (0.55), beautiful (0.44)"
+ours,S1,0.3,2,11,"the, a","the (1.00), a (0.75)"
+ours_fixed,S1,0.3,9,11,"and, the, of","and (1.00), the (0.84), of (0.80), resilience (0.72), a (0.70), is (0.47), beautiful (0.42), portrait (0.42), film (0.16)"
+meghna,S1,0.3,0,11,,
+ours,S1,0.5,2,11,"the, a","the (1.00), a (0.75)"
+ours_fixed,S1,0.5,8,11,"and, resilience, the","and (1.00), resilience (0.90), the (0.71), a (0.53), portrait (0.53), of (0.50), is (0.25), film (0.20)"
+meghna,S1,0.5,0,11,,
+ours,S1,1.0,1,11,the,the (1.00)
+ours_fixed,S1,1.0,5,11,"the, and, a","the (1.00), and (0.92), a (0.53), of (0.42), portrait (0.28)"
+meghna,S1,1.0,0,11,,
+ours,S2,0.0,3,10,"and, of, an","and (1.00), of (0.85), an (0.80)"
+ours_fixed,S2,0.0,10,10,"an, and, of","an (1.00), and (0.93), of (0.55), is (0.53), this (0.52), movie (0.43), money (0.42), absolute (0.35), waste (0.35), time (0.11)"
+meghna,S2,0.0,4,10,"is, waste, this","is (1.00), waste (1.00), this (0.49), absolute (0.49)"
+ours,S2,0.3,1,10,an,an (1.00)
+ours_fixed,S2,0.3,9,10,"and, of, an","and (1.00), of (0.81), an (0.64), is (0.48), movie (0.37), this (0.30), waste (0.30), money (0.19), time (0.16)"
+meghna,S2,0.3,3,10,"is, absolute, waste","is (1.00), absolute (1.00), waste (1.00)"
+ours,S2,0.5,1,10,an,an (1.00)
+ours_fixed,S2,0.5,7,10,"and, of, an","and (1.00), of (0.81), an (0.64), is (0.48), this (0.30), waste (0.30), movie (0.21)"
+meghna,S2,0.5,1,10,waste,waste (1.00)
+ours,S2,1.0,0,10,,
+ours_fixed,S2,1.0,4,10,"and, of, an","and (1.00), of (0.89), an (0.58), this (0.50)"
+meghna,S2,1.0,0,10,,
+ours,S3,0.0,4,12,"a, the, it","a (1.00), the (1.00), it (0.55), at (0.39)"
+ours_fixed,S3,0.0,11,12,"the, performances, are","the (1.00), performances (0.73), are (0.72), but (0.67), a (0.43), outstanding (0.40), at (0.34), times (0.27), s (0.17), it (0.10), bit (0.10)"
+meghna,S3,0.0,4,12,"performances, outstanding, but","performances (1.00), outstanding (0.90), but (0.81), are (0.38)"
+ours,S3,0.3,2,12,"the, a","the (1.00), a (0.72)"
+ours_fixed,S3,0.3,9,12,"the, a, outstanding","the (1.00), a (0.91), outstanding (0.60), times (0.57), performances (0.50), at (0.48), but (0.47), it (0.22), bit (0.22)"
+meghna,S3,0.3,2,12,"are, outstanding","are (1.00), outstanding (1.00)"
+ours,S3,0.5,2,12,"the, a","the (1.00), a (0.72)"
+ours_fixed,S3,0.5,8,12,"the, a, at","the (1.00), a (0.56), at (0.48), but (0.25), outstanding (0.25), it (0.22), times (0.22), performances (0.17)"
+meghna,S3,0.5,2,12,"are, outstanding","are (1.00), outstanding (1.00)"
+ours,S3,1.0,0,12,,
+ours_fixed,S3,1.0,6,12,"the, at, a","the (1.00), at (0.48), a (0.40), but (0.25), it (0.22), times (0.22)"
+meghna,S3,1.0,1,12,outstanding,outstanding (1.00)
+ours,S4,0.0,2,7,"a, and","a (1.00), and (0.68)"
+ours_fixed,S4,0.0,7,7,"a, and, experience","a (1.00), and (0.57), experience (0.49), tedious (0.47), forgettable (0.40), completely (0.21), dull (0.08)"
+meghna,S4,0.0,4,7,"dull, and, completely","dull (1.00), and (0.63), completely (0.43), forgettable (0.43)"
+ours,S4,0.3,1,7,a,a (1.00)
+ours_fixed,S4,0.3,6,7,"and, a, completely","and (1.00), a (0.94), completely (0.32), forgettable (0.32), experience (0.22), dull (0.16)"
+meghna,S4,0.3,3,7,"dull, completely, forgettable","dull (1.00), completely (1.00), forgettable (1.00)"
+ours,S4,0.5,1,7,a,a (1.00)
+ours_fixed,S4,0.5,6,7,"and, a, completely","and (1.00), a (0.66), completely (0.32), forgettable (0.32), experience (0.22), dull (0.16)"
+meghna,S4,0.5,1,7,dull,dull (1.00)
+ours,S4,1.0,1,7,a,a (1.00)
+ours_fixed,S4,1.0,4,7,"a, completely, forgettable","a (1.00), completely (0.48), forgettable (0.48), and (0.35)"
+meghna,S4,1.0,0,7,,
+ours,S5,0.0,6,12,"and, of, the","and (1.00), of (0.90), the (0.72), the (0.72), brilliant (0.47), nothing (0.40)"
+ours_fixed,S5,0.0,12,12,"and, the, the","and (1.00), the (0.98), the (0.96), brilliant (0.89), of (0.85), inspired (0.53), acting (0.44), is (0.40), is (0.40), direction (0.39), nothing (0.36), short (0.25)"
+meghna,S5,0.0,4,12,"is, inspired, and","is (1.00), inspired (1.00), and (1.00), brilliant (1.00)"
+ours,S5,0.3,2,12,"the, the","the (1.00), the (1.00)"
+ours_fixed,S5,0.3,10,12,"and, the, the","and (1.00), the (0.83), the (0.83), of (0.64), inspired (0.63), nothing (0.43), is (0.27), acting (0.25), is (0.20), brilliant (0.19)"
+meghna,S5,0.3,1,12,inspired,inspired (1.00)
+ours,S5,0.5,2,12,"the, the","the (1.00), the (0.56)"
+ours_fixed,S5,0.5,9,12,"and, the, the","and (1.00), the (0.83), the (0.83), of (0.64), nothing (0.43), inspired (0.36), is (0.27), is (0.20), brilliant (0.19)"
+meghna,S5,0.5,1,12,inspired,inspired (1.00)
+ours,S5,1.0,0,12,,
+ours_fixed,S5,1.0,6,12,"and, the, the","and (1.00), the (0.82), the (0.82), of (0.55), brilliant (0.28), nothing (0.24)"
+meghna,S5,1.0,0,12,,
+ours,S6,0.0,3,9,"and, a, with","and (1.00), a (0.85), with (0.33)"
+ours_fixed,S6,0.0,9,9,"a, and, visuals","a (1.00), and (0.79), visuals (0.53), of (0.53), breathtaking (0.48), masterpiece (0.45), emotion (0.32), storytelling (0.30), with (0.24)"
+meghna,S6,0.0,1,9,masterpiece,masterpiece (1.00)
+ours,S6,0.3,1,9,a,a (1.00)
+ours_fixed,S6,0.3,9,9,"a, and, of","a (1.00), and (0.95), of (0.63), breathtaking (0.55), emotion (0.45), visuals (0.35), with (0.33), masterpiece (0.20), storytelling (0.15)"
+meghna,S6,0.3,0,9,,
+ours,S6,0.5,1,9,a,a (1.00)
+ours_fixed,S6,0.5,9,9,"a, and, of","a (1.00), and (0.95), of (0.63), breathtaking (0.55), emotion (0.45), visuals (0.35), with (0.33), masterpiece (0.20), storytelling (0.15)"
+meghna,S6,0.5,0,9,,
+ours,S6,1.0,0,9,,
+ours_fixed,S6,1.0,5,9,"and, breathtaking, with","and (1.00), breathtaking (0.66), with (0.41), a (0.38), of (0.26)"
+meghna,S6,1.0,0,9,,
+ours,S7,0.0,2,10,"of, and","of (1.00), and (0.66)"
+ours_fixed,S7,0.0,10,10,"and, or, charm","and (1.00), or (0.78), charm (0.78), devoid (0.67), painfully (0.57), of (0.50), utterly (0.44), any (0.44), boring (0.44), originality (0.38)"
+meghna,S7,0.0,5,10,"boring, devoid, and","boring (1.00), devoid (0.98), and (0.73), utterly (0.64), painfully (0.30)"
+ours,S7,0.3,0,10,,
+ours_fixed,S7,0.3,10,10,"and, or, devoid","and (1.00), or (1.00), devoid (0.86), of (0.64), any (0.56), utterly (0.43), painfully (0.41), originality (0.37), charm (0.29), boring (0.13)"
+meghna,S7,0.3,3,10,"boring, utterly, devoid","boring (1.00), utterly (1.00), devoid (1.00)"
+ours,S7,0.5,0,10,,
+ours_fixed,S7,0.5,8,10,"and, or, devoid","and (1.00), or (0.89), devoid (0.76), of (0.71), any (0.62), utterly (0.26), originality (0.26), boring (0.15)"
+meghna,S7,0.5,2,10,"boring, devoid","boring (1.00), devoid (1.00)"
+ours,S7,1.0,0,10,,
+ours_fixed,S7,1.0,3,10,"and, of, any","and (1.00), of (0.53), any (0.44)"
+meghna,S7,1.0,1,10,boring,boring (1.00)
+ours,S8,0.0,4,12,"the, the, but","the (1.00), the (0.51), but (0.31), a (0.22)"
+ours_fixed,S8,0.0,11,12,"the, a, the","the (1.00), a (0.95), the (0.88), captivating (0.77), but (0.73), actor (0.57), screenplay (0.42), is (0.39), turn (0.28), weak (0.13), delivers (0.13)"
+meghna,S8,0.0,3,12,"but, delivers, captivating","but (1.00), delivers (0.68), captivating (0.20)"
+ours,S8,0.3,2,12,"the, the","the (1.00), the (1.00)"
+ours_fixed,S8,0.3,10,12,"a, the, the","a (1.00), the (0.95), the (0.91), but (0.87), screenplay (0.57), captivating (0.56), is (0.27), turn (0.20), delivers (0.18), actor (0.16)"
+meghna,S8,0.3,1,12,delivers,delivers (1.00)
+ours,S8,0.5,1,12,the,the (1.00)
+ours_fixed,S8,0.5,9,12,"the, the, a","the (1.00), the (0.86), a (0.73), but (0.46), is (0.30), screenplay (0.29), turn (0.21), delivers (0.20), actor (0.17)"
+meghna,S8,0.5,1,12,delivers,delivers (1.00)
+ours,S8,1.0,0,12,,
+ours_fixed,S8,1.0,5,12,"the, the, a","the (1.00), the (1.00), a (0.47), delivers (0.35), but (0.31)"
+meghna,S8,1.0,0,12,,
+ours,S9,0.0,6,12,"a, the, and","a (1.00), the (1.00), and (0.84), for (0.84), stood (0.65), betrays (0.55)"
+ours_fixed,S9,0.0,10,12,"a, the, for","a (1.00), the (0.81), for (0.72), and (0.64), that (0.60), sequel (0.51), betrays (0.38), everything (0.22), original (0.15), stood (0.10)"
+meghna,S9,0.0,3,12,"betrays, disappointing, hollow","betrays (1.00), disappointing (0.63), hollow (0.32)"
+ours,S9,0.3,2,12,"a, the","a (1.00), the (0.57)"
+ours_fixed,S9,0.3,9,12,"a, and, the","a (1.00), and (0.86), the (0.83), for (0.75), that (0.37), sequel (0.27), everything (0.23), stood (0.16), betrays (0.14)"
+meghna,S9,0.3,2,12,"hollow, disappointing","hollow (1.00), disappointing (1.00)"
+ours,S9,0.5,2,12,"the, a","the (1.00), a (0.75)"
+ours_fixed,S9,0.5,9,12,"and, a, the","and (1.00), a (0.77), the (0.68), for (0.56), that (0.43), sequel (0.32), everything (0.27), stood (0.19), betrays (0.16)"
+meghna,S9,0.5,1,12,disappointing,disappointing (1.00)
+ours,S9,1.0,0,12,,
+ours_fixed,S9,1.0,8,12,"and, the, a","and (1.00), the (0.81), a (0.42), everything (0.39), for (0.35), stood (0.28), that (0.23), betrays (0.23)"
+meghna,S9,1.0,0,12,,
+ours,S10,0.0,3,9,"to, endlessly, from","to (1.00), endlessly (0.48), from (0.37)"
+ours_fixed,S10,0.0,9,9,"and, heartfelt, to","and (1.00), heartfelt (0.77), to (0.63), funny (0.50), end (0.50), entertaining (0.46), beginning (0.37), endlessly (0.29), from (0.21)"
+meghna,S10,0.0,3,9,"funny, and, entertaining","funny (1.00), and (0.64), entertaining (0.29)"
+ours,S10,0.3,1,9,to,to (1.00)
+ours_fixed,S10,0.3,9,9,"and, heartfelt, to","and (1.00), heartfelt (0.60), to (0.53), funny (0.50), entertaining (0.30), endlessly (0.29), beginning (0.19), end (0.13), from (0.08)"
+meghna,S10,0.3,3,9,"funny, and, entertaining","funny (1.00), and (1.00), entertaining (1.00)"
+ours,S10,0.5,0,9,,
+ours_fixed,S10,0.5,8,9,"and, heartfelt, to","and (1.00), heartfelt (0.74), to (0.41), entertaining (0.37), endlessly (0.37), funny (0.26), beginning (0.24), from (0.10)"
+meghna,S10,0.5,1,9,funny,funny (1.00)
+ours,S10,1.0,0,9,,
+ours_fixed,S10,1.0,8,9,"heartfelt, endlessly, to","heartfelt (1.00), endlessly (0.88), to (0.62), beginning (0.59), and (0.48), funny (0.32), entertaining (0.32), from (0.23)"
+meghna,S10,1.0,0,9,,

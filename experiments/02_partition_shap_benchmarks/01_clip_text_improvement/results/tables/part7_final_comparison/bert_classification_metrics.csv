@@ -1,0 +1,2 @@
+condition,accuracy,balanced_accuracy,macro_f1,negative_precision,negative_recall,negative_f1,negative_support,positive_precision,positive_recall,positive_f1,positive_support,true_neg,false_pos,false_neg,true_pos
+bert_sst2,0.936,0.9359999999999999,0.935990782672705,0.9467213114754098,0.924,0.9352226720647774,250,0.92578125,0.948,0.9367588932806324,250,231,19,13,237

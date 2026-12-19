@@ -1,0 +1,57 @@
+family,class_name,prompt_index,prompt,cosine_to_prototype
+baseline_movie_review,NEG,1,This movie is terrible.,0.989168643951416
+baseline_movie_review,NEG,2,I hated this movie.,0.9684721231460571
+baseline_movie_review,NEG,3,This is a bad film.,0.9869018793106079
+baseline_movie_review,NEG,4,The film was disappointing.,0.9768128991127014
+baseline_movie_review,NEG,5,This is a negative movie review.,0.9670942425727844
+baseline_movie_review,POS,1,This movie is excellent.,0.9926541447639465
+baseline_movie_review,POS,2,I loved this movie.,0.9827059507369995
+baseline_movie_review,POS,3,This is a good film.,0.9889059066772461
+baseline_movie_review,POS,4,The film was enjoyable.,0.9795309901237488
+baseline_movie_review,POS,5,This is a positive movie review.,0.9699881076812744
+symmetric_review_judgement,NEG,1,This is a negative review.,0.9824738502502441
+symmetric_review_judgement,NEG,2,The reviewer gives a negative opinion.,0.9796509742736816
+symmetric_review_judgement,NEG,3,The review expresses dislike.,0.9734331369400024
+symmetric_review_judgement,NEG,4,The reviewer thought it was bad.,0.9857951402664185
+symmetric_review_judgement,NEG,5,The overall judgement is negative.,0.9362726211547852
+symmetric_review_judgement,POS,1,This is a positive review.,0.9857096076011658
+symmetric_review_judgement,POS,2,The reviewer gives a positive opinion.,0.9783742427825928
+symmetric_review_judgement,POS,3,The review expresses approval.,0.9779497385025024
+symmetric_review_judgement,POS,4,The reviewer thought it was good.,0.9870917797088623
+symmetric_review_judgement,POS,5,The overall judgement is positive.,0.9462776184082031
+symmetric_film_quality,NEG,1,This is a terrible film.,0.9925663471221924
+symmetric_film_quality,NEG,2,This is a poorly made film.,0.9921098947525024
+symmetric_film_quality,NEG,3,This is an unpleasant film.,0.9903997182846069
+symmetric_film_quality,NEG,4,This is a disappointing film.,0.988520622253418
+symmetric_film_quality,NEG,5,This is a film of very low quality.,0.9588208198547363
+symmetric_film_quality,POS,1,This is an excellent film.,0.9941962361335754
+symmetric_film_quality,POS,2,This is a well-made film.,0.9967824220657349
+symmetric_film_quality,POS,3,This is an enjoyable film.,0.9936574697494507
+symmetric_film_quality,POS,4,This is a satisfying film.,0.9903509616851807
+symmetric_film_quality,POS,5,This is a film of very high quality.,0.9814354181289673
+symmetric_audience_reaction,NEG,1,I strongly disliked this film.,0.9947185516357422
+symmetric_audience_reaction,NEG,2,Watching this film was unpleasant.,0.9920920133590698
+symmetric_audience_reaction,NEG,3,This film left a bad impression.,0.9952734708786011
+symmetric_audience_reaction,NEG,4,I would not recommend this film.,0.9920073747634888
+symmetric_audience_reaction,NEG,5,My reaction to this film was negative.,0.987147331237793
+symmetric_audience_reaction,POS,1,I strongly liked this film.,0.9926965832710266
+symmetric_audience_reaction,POS,2,Watching this film was pleasant.,0.9911972284317017
+symmetric_audience_reaction,POS,3,This film left a good impression.,0.9925104379653931
+symmetric_audience_reaction,POS,4,I would recommend this film.,0.9913182258605957
+symmetric_audience_reaction,POS,5,My reaction to this film was positive.,0.9828147888183594
+balanced_diverse_ensemble,NEG,1,This is a negative review.,0.9618626236915588
+balanced_diverse_ensemble,NEG,2,This movie is terrible.,0.9747047424316406
+balanced_diverse_ensemble,NEG,3,The film was disappointing.,0.9805302619934082
+balanced_diverse_ensemble,NEG,4,The reviewer disliked the film.,0.9676147103309631
+balanced_diverse_ensemble,NEG,5,This film left a bad impression.,0.9851888418197632
+balanced_diverse_ensemble,NEG,6,The overall judgement is negative.,0.931522011756897
+balanced_diverse_ensemble,NEG,7,This was an unenjoyable experience.,0.9519627094268799
+balanced_diverse_ensemble,NEG,8,I would not recommend this film.,0.9805072546005249
+balanced_diverse_ensemble,POS,1,This is a positive review.,0.9641499519348145
+balanced_diverse_ensemble,POS,2,This movie is excellent.,0.9701937437057495
+balanced_diverse_ensemble,POS,3,The film was satisfying.,0.979048490524292
+balanced_diverse_ensemble,POS,4,The reviewer liked the film.,0.962472677230835
+balanced_diverse_ensemble,POS,5,This film left a good impression.,0.9875191450119019
+balanced_diverse_ensemble,POS,6,The overall judgement is positive.,0.9344976544380188
+balanced_diverse_ensemble,POS,7,This was an enjoyable experience.,0.9515690803527832
+balanced_diverse_ensemble,POS,8,I would recommend this film.,0.9764732122421265

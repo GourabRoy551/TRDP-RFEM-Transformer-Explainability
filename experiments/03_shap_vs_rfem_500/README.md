@@ -11,3 +11,5 @@ I kept the examples and the evaluation code fixed so each comparison could be pa
 All three use K = 0, 0.3, 0.5 and 1.0. The [paired comparison](04_comparison/) includes the saved per-sample values and the [shared tests](shared/tests/) check intermediate tensors against eight frozen fixtures.
 
 In the [prepared workspace](../../docs/reproducibility.md), open `rfem_500_experiments/`. See the [reproduction guide](../../docs/reproducibility.md) before running the full evaluations.
+
+[Browse results by study](../../docs/results.md)

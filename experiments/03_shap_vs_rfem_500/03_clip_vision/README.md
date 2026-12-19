@@ -4,4 +4,4 @@ The CLS row is reduced to 49 ordered patches. Image preprocessing and the target
 
 In the [prepared workspace](../../../docs/reproducibility.md), open `rfem_500_experiments/clip_vision_rfem_500/`. Start with `python src/generate.py --help` and the smoke selection. The full evaluation also needs the earlier SHAP outputs.
 
-[Saved numerical results](results/)
+[Browse the plots, tables and full downloads](results/)

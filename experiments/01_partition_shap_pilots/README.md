@@ -10,3 +10,5 @@ I started with ten sentences so I could read every explanation. The next step wa
 | [CLIP vision](04_clip_vision/) | Explain image embedding similarity on ten images. |
 
 The first three studies share examples. The images are independent of those sentences.
+
+[Browse results by study](../../docs/results.md)

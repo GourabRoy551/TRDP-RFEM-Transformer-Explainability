@@ -49,3 +49,8 @@ __pycache__/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Keep downloaded archives local. Only the curated plots are tracked.
+.artifacts/
+!experiments/**/results/plots/**/*.png
+!experiments/**/results/plots/*.png

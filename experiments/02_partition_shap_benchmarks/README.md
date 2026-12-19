@@ -7,3 +7,5 @@ The two text experiments share one balanced set of 500 reviews. They answer diff
 3. [CLIP on COCO](03_clip_vision_coco_500/) extends the ten-image pilot to 500 images using a fixed image list and target boxes.
 
 See [the input guide](../../docs/datasets.md) for what each stage needs.
+
+[Browse results by study](../../docs/results.md)

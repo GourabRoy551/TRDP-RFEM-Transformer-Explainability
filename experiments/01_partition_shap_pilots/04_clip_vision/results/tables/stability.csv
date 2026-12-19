@@ -1,0 +1,2 @@
+image_id,reference_max_evals,rerun_max_evals,spearman,top_5_overlap,sign_agreement,max_abs_patch_difference,same_top_patch,rerun_model_evaluations,rerun_runtime_seconds
+I1,500,1000,0.9824489795918365,0.8,1.0,0.0027266768548561693,1,1000,2.3608119999989867

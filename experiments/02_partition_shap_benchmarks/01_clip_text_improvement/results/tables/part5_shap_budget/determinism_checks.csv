@@ -1,0 +1,11 @@
+condition,sentence_id,budget,maximum_absolute_shap_difference,maximum_absolute_base_difference,maximum_absolute_score_difference,repeat_runtime_seconds,repeat_actual_model_evaluations
+zero_shot_prompt,ST00008,500,0.0,0.0,0.0,0.09948700002860278,36
+zero_shot_prompt,ST00014,500,0.0,0.0,0.0,0.5372172000352293,172
+zero_shot_prompt,ST00020,500,0.0,0.0,0.0,5.237027800059877,500
+zero_shot_prompt,ST00032,500,0.0,0.0,0.0,0.3261981999967247,124
+zero_shot_prompt,ST00038,500,0.0,0.0,0.0,2.660705200047232,500
+frozen_linear_head,ST00008,500,0.0,0.0,0.0,0.0994718000292778,36
+frozen_linear_head,ST00014,500,0.0,0.0,0.0,0.5408938000909984,172
+frozen_linear_head,ST00020,500,0.0,0.0,0.0,4.766467900015414,500
+frozen_linear_head,ST00032,500,0.0,0.0,0.0,0.3230705000460148,124
+frozen_linear_head,ST00038,500,0.0,0.0,0.0,2.307905099936761,500

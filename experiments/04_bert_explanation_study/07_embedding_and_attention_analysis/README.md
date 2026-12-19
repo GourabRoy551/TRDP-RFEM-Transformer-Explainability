@@ -14,4 +14,4 @@ The same code covers SST-2 and AG News.
 
 In the [prepared workspace](../../../docs/reproducibility.md), open `RFEM_BERT_explanation_study/bert_rfem_agnews/03_bert_embedding/`. Check the two datasets and baseline runs before the paired analysis.
 
-[Saved numerical results](results/)
+[Browse the plots, tables and full downloads](results/)

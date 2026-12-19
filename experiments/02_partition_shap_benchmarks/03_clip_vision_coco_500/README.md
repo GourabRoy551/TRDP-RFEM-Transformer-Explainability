@@ -11,4 +11,4 @@ The approved boxes are already included. No annotation approval is applied by th
 
 In the [prepared workspace](../../../docs/reproducibility.md), open `clip_vision_shap_500_coco/`. The original runners are `full_run/run_full_shap.py` and `full_run/run_metrics_phase7.py`.
 
-[Saved numerical results](results/)
+[Browse the plots, tables and full downloads](results/)

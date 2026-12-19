@@ -16,4 +16,4 @@ The pilot has 20 examples. Budget selection uses a different 40-sentence develop
 
 In the [prepared workspace](../../../docs/reproducibility.md), open `clip_text_shap_improved/`. Use `python scripts/prepare_datasets.py` with the local SST-2 files, then run the parts in order. The saved [prompt choice](configs/frozen_prompt_manifest.json) and [budget](configs/frozen_shap_budget_manifest.json) are included.
 
-[Saved numerical results](results/)
+[Browse the plots, tables and full downloads](results/)

@@ -1,0 +1,13 @@
+pair,correctness_group,sentences,mean_abs_rank_spearman,mean_top_k_overlap_rate,mean_sign_agreement
+bert_sst2 vs zero_shot_prompt,both_correct,332,0.24032301096670725,0.5012048192771085,0.6091616595462139
+bert_sst2 vs zero_shot_prompt,left_only_correct,136,0.21127191930236483,0.4632352941176471,0.5977608102494433
+bert_sst2 vs zero_shot_prompt,right_only_correct,19,0.1711264081145715,0.5157894736842106,0.5636278290740534
+bert_sst2 vs zero_shot_prompt,both_incorrect,13,0.2134825248927224,0.4923076923076923,0.5835375544383641
+bert_sst2 vs frozen_linear_head,both_correct,390,0.4225977849729361,0.6143589743589744,0.6724008346301628
+bert_sst2 vs frozen_linear_head,left_only_correct,78,0.38617968799328484,0.558974358974359,0.6636317487555959
+bert_sst2 vs frozen_linear_head,right_only_correct,14,0.5220793445801035,0.6428571428571427,0.6723085259575942
+bert_sst2 vs frozen_linear_head,both_incorrect,18,0.4294272517192237,0.6333333333333333,0.711237346690563
+zero_shot_prompt vs frozen_linear_head,both_correct,320,0.36026840618216227,0.574375,0.6870481397380704
+zero_shot_prompt vs frozen_linear_head,left_only_correct,31,0.3624446380515966,0.5161290322580645,0.664088912208795
+zero_shot_prompt vs frozen_linear_head,right_only_correct,84,0.3604685244888092,0.5571428571428572,0.6804262888121942
+zero_shot_prompt vs frozen_linear_head,both_incorrect,65,0.3570844705151258,0.5323076923076923,0.6947276442451238

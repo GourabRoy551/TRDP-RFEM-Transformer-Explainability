@@ -4,4 +4,4 @@ Both runs start from our original RFEM. Only the cells used to estimate the head
 
 In the [prepared workspace](../../../docs/reproducibility.md), open `RFEM_BERT_explanation_study/controlled_content_statistics_ablation/`. Use `run_experiment.ps1` for K = 0 and `run_k_sweep.ps1` for the sweep.
 
-[Saved numerical results](results/)
+[Browse the plots, tables and full downloads](results/)

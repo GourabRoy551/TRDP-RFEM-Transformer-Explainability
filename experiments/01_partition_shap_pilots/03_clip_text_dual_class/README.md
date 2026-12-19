@@ -4,4 +4,4 @@ I averaged normalized CLIP text embeddings within each [prompt set](prompts.json
 
 In the [prepared workspace](../../../docs/reproducibility.md), open `clip_text_shap/`. Run `run_clip_text_shap.bat` after the BERT dual-class pilot.
 
-[Saved numerical results](results/)
+[Browse the plots, tables and full downloads](results/)

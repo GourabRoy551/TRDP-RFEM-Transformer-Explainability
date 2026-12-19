@@ -1,6 +1,6 @@
 # Comparing the ten BERT explanations
 
-The first seven methods were evaluated before the absLRP extension. The [combination script](src/step6_combined.py) reconstructs those rows and adds contrastive absLRP, target-only absLRP and Gradient ? Input.
+The first seven methods were evaluated before the absLRP extension. The [combination script](src/step6_combined.py) reconstructs those rows and adds contrastive absLRP, target-only absLRP and Gradient × Input.
 
 | Dataset | Original seven methods | All ten methods | Paired comparisons |
 |---|---|---|---|
@@ -9,4 +9,4 @@ The first seven methods were evaluated before the absLRP extension. The [combina
 
 Run `python tools/compare_bert.py` from the repository root to verify the shared rows and print the saved comparison. No model is loaded. Each row has its own eligible set. For a method-to-method claim, use the matched examples in the paired tables.
 
-[Saved numerical results](results/)
+[Browse the plots, tables and full downloads](results/)

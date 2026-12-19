@@ -1,6 +1,6 @@
 # absLRP on BERT
 
-I implemented relevance propagation for BERT and compared the contrastive and target-only versions with Gradient ? Input. The separate mosaic experiment asks whether an explanation concentrates on the text associated with the target class.
+I implemented relevance propagation for BERT and compared the contrastive and target-only versions with Gradient × Input. The separate mosaic experiment asks whether an explanation concentrates on the text associated with the target class.
 
 - [BERT implementation](src/bert_abslrp.py) and [propagation rules](src/primitive_rules.py)
 - [Method details](METHOD_NOTES.md) with paths relative to the prepared workspace
@@ -11,4 +11,4 @@ For the optional primitive verification I used [the authors' reference implement
 
 In the [prepared workspace](../../../docs/reproducibility.md), open `RFEM_BERT_explanation_study/abslrp_bert/`. The scripts run from the study root as `python abslrp_bert/code/<script>.py`. The stage order is documented in the reproduction guide.
 
-[Saved numerical results](results/)
+[Browse the plots, tables and full downloads](results/)

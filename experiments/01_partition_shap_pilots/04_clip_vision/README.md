@@ -7,4 +7,4 @@ Each image is compared with perturbed versions of itself. The 224 by 224 crop gi
 
 The [image list](data/images.csv) records the exact input hashes. Images are supplied separately.
 
-[Saved numerical results](results/)
+[Browse the plots, tables and full downloads](results/)

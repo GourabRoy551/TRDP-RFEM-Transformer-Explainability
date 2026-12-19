@@ -4,4 +4,4 @@ The primary experiment uses the original binary filter. A secondary run keeps th
 
 In the [prepared workspace](../../../docs/reproducibility.md), open `rfem_500_experiments/bert_rfem_500/`. Start with `python src/generate.py --help` and the smoke selection. The full evaluation also needs the earlier SHAP outputs.
 
-[Saved numerical results](results/)
+[Browse the plots, tables and full downloads](results/)

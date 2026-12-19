@@ -1,6 +1,6 @@
 # Experiment index
 
-The numbers give a reading order. To run the code, follow the [reproduction guide](reproducibility.md).
+The numbers give a reading order. Browse the [plots and tables](results.md) for all 21 studies. To run the code, follow the [reproduction guide](reproducibility.md).
 
 ## 1. [Partition SHAP pilots](../experiments/01_partition_shap_pilots/)
 

@@ -4,4 +4,4 @@ The [summary table](results/summary_tables.csv) contains the original scores. Th
 
 In the [prepared workspace](../../../docs/reproducibility.md), open `rfem_500_experiments/comparison/`. The full rebuild starts from `src/build_comparison.py` and requires all earlier checks and intermediate results.
 
-[Saved numerical results](results/)
+[Browse the plots, tables and full downloads](results/)

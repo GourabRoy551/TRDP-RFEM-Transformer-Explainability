@@ -7,4 +7,4 @@ The [evaluation set](data/evaluation_500.csv) contains 250 reviews from each cla
 
 The linear head belongs to the [earlier CLIP study](../01_clip_text_improvement/).
 
-[Saved numerical results](results/)
+[Browse the plots, tables and full downloads](results/)

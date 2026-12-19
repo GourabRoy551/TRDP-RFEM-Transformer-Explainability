@@ -10,4 +10,4 @@ The [comparison table](results/comparison/all_methods_summary.csv) includes the 
 
 In the [prepared workspace](../../../docs/reproducibility.md), open `RFEM_BERT_explanation_study/bert_rfem_from_zero/`. Open the notebooks in their numbered subfolders using the rfem kernel. The last notebook is under `comparison/`.
 
-[Saved numerical results](results/)
+[Browse the plots, tables and full downloads](results/)

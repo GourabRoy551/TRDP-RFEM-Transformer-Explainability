@@ -1,0 +1,2 @@
+image_id,reference_max_evals,rerun_max_evals,spearman,top_5_overlap,sign_agreement,max_abs_patch_difference,same_top_patch,rerun_model_evaluations,rerun_runtime_seconds
+COCO_000000177489,500,1000,0.9597959183673468,0.8,1.0,0.004869226974492163,1,1000,1.9865455001126975

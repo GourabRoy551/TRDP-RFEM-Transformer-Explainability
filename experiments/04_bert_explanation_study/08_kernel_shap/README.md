@@ -6,4 +6,4 @@ The [estimator](src/kshap_core.py) is implemented in NumPy. The [combined evalua
 
 In the [prepared workspace](../../../docs/reproducibility.md), open `RFEM_BERT_explanation_study/bert_rfem_agnews/04_kernel_shap/`. Start with `python kshap_cputest.py` in the configured environment. The full evaluation uses saved model and split metadata.
 
-[Saved numerical results](results/)
+[Browse the plots, tables and full downloads](results/)

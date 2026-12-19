@@ -1,0 +1,10 @@
+left_model,right_model,agreement
+zero_shot_prompt,zero_shot_prompt,1.0
+zero_shot_prompt,frozen_linear_head,0.77
+zero_shot_prompt,bert_sst2,0.69
+frozen_linear_head,zero_shot_prompt,0.77
+frozen_linear_head,frozen_linear_head,1.0
+frozen_linear_head,bert_sst2,0.816
+bert_sst2,zero_shot_prompt,0.69
+bert_sst2,frozen_linear_head,0.816
+bert_sst2,bert_sst2,1.0
