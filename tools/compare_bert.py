@@ -3,7 +3,7 @@ import csv
 from math import isclose
 from pathlib import Path
 
-RESULTS = (Path(__file__).resolve().parents[1] / "experiments" /
+RESULTS = (Path(__file__).resolve().parents[1] / "TRDP2_Explanation_Evaluation" /
            "04_bert_explanation_study" / "10_combined_evaluation" / "results")
 
 

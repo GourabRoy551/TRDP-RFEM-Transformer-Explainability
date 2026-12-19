@@ -1,0 +1,19 @@
+method,k,method_label,top_category,count,pct
+vanilla,,Vanilla,special,4425,44.25
+vanilla,,Vanilla,punct,458,4.58
+vanilla,,Vanilla,content,5117,51.17
+rollout,,Rollout,special,10000,100.0
+rollout,,Rollout,punct,0,0.0
+rollout,,Rollout,content,0,0.0
+rfem,0.0,RFEM K=0,special,10000,100.0
+rfem,0.0,RFEM K=0,punct,0,0.0
+rfem,0.0,RFEM K=0,content,0,0.0
+rfem,0.3,RFEM K=0.3,special,10000,100.0
+rfem,0.3,RFEM K=0.3,punct,0,0.0
+rfem,0.3,RFEM K=0.3,content,0,0.0
+rfem,0.5,RFEM K=0.5,special,10000,100.0
+rfem,0.5,RFEM K=0.5,punct,0,0.0
+rfem,0.5,RFEM K=0.5,content,0,0.0
+rfem,1.0,RFEM K=1,special,10000,100.0
+rfem,1.0,RFEM K=1,punct,0,0.0
+rfem,1.0,RFEM K=1,content,0,0.0

@@ -20,7 +20,40 @@ Optional inputs are directories on your machine. Supply them when creating the r
 python tools/prepare_workspace.py --name full --sst2 "path/to/SST-2" --trdp1 "path/to/TRDP1/trdp" --coco-images "path/to/val2017" --pilot-images "path/to/pilot/images"
 ```
 
-The two image options copy only the listed files and verify their hashes. The TRDP I directory is needed for checks against the separate original sources. The snapshot tests work from the bundled fixtures. See [datasets](datasets.md) for the other inputs.
+The two image options copy only the listed files and verify their hashes. The default workspace already contains the original TRDP I scripts. Use `--trdp1` only to point TRDP II provenance checks to a separate original project. The snapshot tests use the bundled fixtures. See [datasets](datasets.md) for the other inputs.
+
+## TRDP I
+
+The source folders separate scripts, runners and recorded results for browsing. The [workspace tool](../tools/prepare_workspace.py) puts the original scripts back beside their inputs and restores the sibling directories expected by all six Windows launchers. It leaves the tracked results untouched.
+
+When you have the original JPEGs and SST-2 training file, supply them from the repository root. Omit an input if the experiment does not need it. `--trdp1-images` expects the directory containing the ten first-semester JPEGs directly. The second-semester pilot uses `--pilot-images` and its own file hashes.
+
+```bash
+python tools/prepare_workspace.py --name first --sst2 "path/to/SST-2" --trdp1-images "path/to/input_images/images"
+cd .runs/first/inputs/TRDP1
+```
+
+Run individual pilots here with the relevant checkpoints available. Each script writes to its own figure folder. The first three are the original pipelines.
+
+```bash
+python rfem_pipeline.py
+python rfem_clip_pipeline.py
+python rfem_clip_vision_pipeline.py
+python rfem_bert_sink_aware.py
+python rfem_clip_text_sink_aware.py
+python rfem_clip_vision_sink_aware.py
+python rfem_bert_grad_weighted.py
+```
+
+For the two quantitative studies, start from `.runs/first/inputs/TRDP1`. The sampler reads `sst2_quantitative_analysis/data/SST-2/train.tsv`. Check its output against the [saved subset hashes](../TRDP1_RFEM_Foundations/04_sst2_sink_analysis_10k/configs/subset_seed42.json) before comparing scores.
+
+```bash
+python sst2_quantitative_analysis/make_10k_sst2_subset.py
+python sst2_quantitative_analysis/quantitative_sink_analysis.py --split-file sst2_quantitative_analysis/data/SST-2/sst2_train_10k_seed42.tsv --split-name train_10k --run-name sst2_train_10k_sink_validation --diagnostic-pdf-examples 12
+python sst2_bert_variants_analysis/bert_variants_analysis.py --run-name bert_variants_sa_gw_aopc_10k --grad-weighted-max-examples 0 --aopc --aopc-max-examples 0
+```
+
+The last command runs the complete gradient and perturbation study. The recorded first-study AOPC configuration has no saved scores. It is separate from this completed variants run. For the following TRDP II commands, return to the prepared workspace root, for example `.runs/local/`.
 
 ## 3. Run selected checks
 
@@ -35,9 +68,9 @@ cd ../clip_vision_shap_faithfulness_metrics
 python -B -m pytest -q tests/test_vision_metrics.py
 ```
 
-The RFEM suite includes a bit-for-bit CPU comparison. Different thread settings can change the last bits of intermediate vision rollouts. The per-stage tests also check numerical tolerances. The full test directories contain additional checks that require original files, images, model weights, checkpoints or completed runs. Run each project's tests separately because several projects use the same local module names.
+The RFEM suite includes a bit-for-bit CPU comparison. Use the default CPU thread settings for the reference run. Forcing both `OMP_NUM_THREADS` and `MKL_NUM_THREADS` to 1 changed the last bits of the two vision rollouts on my machine. The per-stage tests also check numerical tolerances. The full test directories contain additional checks that require original files, images, model weights, checkpoints or completed runs. Run each project's tests separately because several projects use the same local module names.
 
-## 4. Run order
+## 4. TRDP II run order
 
 The paths below are relative to the prepared directory. Use the actual scripts inside that directory, especially for notebooks and cross-project evaluations.
 
@@ -50,7 +83,7 @@ The paths below are relative to the prepared directory. Use the actual scripts i
 
 ### Paired SHAP and RFEM benchmark
 
-The [specification](../experiments/03_shap_vs_rfem_500/SPEC_LOCK.md) records the filtering and readout used for each encoder. In `rfem_500_experiments`, each of `bert_rfem_500`, `clip_text_rfem_500` and `clip_vision_rfem_500` contains its own generator, evaluator and checks.
+The [specification](../TRDP2_Explanation_Evaluation/03_shap_vs_rfem_500/SPEC_LOCK.md) records the filtering and readout used for each encoder. In `rfem_500_experiments`, each of `bert_rfem_500`, `clip_text_rfem_500` and `clip_vision_rfem_500` contains its own generator, evaluator and checks.
 
 Run the following inside one of the two text folders to generate a smoke sample. For vision, omit `--set evaluation` and use `--out outputs/values/smoke`.
 

@@ -5,4 +5,4 @@ tools/*.py text eol=lf
 tools/layout.json text eol=lf
 *.npz binary
 *.ipynb linguist-generated=false
-experiments/**/references/** linguist-vendored
+TRDP2_Explanation_Evaluation/**/references/** linguist-vendored

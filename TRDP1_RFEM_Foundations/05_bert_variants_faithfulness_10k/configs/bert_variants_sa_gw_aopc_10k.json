@@ -1,0 +1,30 @@
+{
+  "data_file": "./sst2_quantitative_analysis/data/SST-2/sst2_train_10k_seed42.tsv",
+  "output_root": "./sst2_bert_variants_analysis/outputs",
+  "run_name": "bert_variants_sa_gw_aopc_10k",
+  "model_name": "textattack/bert-base-uncased-SST-2",
+  "max_examples": null,
+  "max_length": 128,
+  "k_values": [
+    0.0,
+    0.3,
+    0.5,
+    1.0
+  ],
+  "device": "auto",
+  "no_figures": false,
+  "no_grad_weighted": false,
+  "grad_weighted_max_examples": 0,
+  "aopc": true,
+  "aopc_max_examples": 0,
+  "aopc_k_fractions": [
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "progress_every": 25,
+  "no_progress_bar": false,
+  "run_dir": "./sst2_bert_variants_analysis/outputs/bert_variants_sa_gw_aopc_10k",
+  "device_resolved": "cpu"
+}

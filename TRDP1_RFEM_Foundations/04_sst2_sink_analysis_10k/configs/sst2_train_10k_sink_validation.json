@@ -1,0 +1,30 @@
+{
+  "data_dir": "./sst2_quantitative_analysis/data/SST-2",
+  "split": "dev",
+  "split_file": "./sst2_quantitative_analysis/data/SST-2/sst2_train_10k_seed42.tsv",
+  "split_name": "train_10k",
+  "output_root": "./sst2_quantitative_analysis/outputs",
+  "run_name": "sst2_train_10k_sink_validation",
+  "model_name": "textattack/bert-base-uncased-SST-2",
+  "max_examples": null,
+  "max_length": 128,
+  "k_values": [
+    0.0,
+    0.3,
+    0.5,
+    1.0
+  ],
+  "device": "auto",
+  "no_figures": false,
+  "faithfulness": false,
+  "mask_top_k": 3,
+  "progress_every": 25,
+  "no_progress_bar": false,
+  "diagnostic_layer": 1,
+  "diagnostic_head": 1,
+  "diagnostic_k": 0.5,
+  "diagnostic_pdf_examples": 12,
+  "split_name_resolved": "train_10k",
+  "run_dir": "./sst2_quantitative_analysis/outputs/sst2_train_10k_sink_validation",
+  "device_resolved": "cpu"
+}

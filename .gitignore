@@ -13,7 +13,7 @@ node_modules/
 *.parquet
 *.npy
 *.npz
-!experiments/03_shap_vs_rfem_500/shared/tests/fixtures/*.npz
+!TRDP2_Explanation_Evaluation/03_shap_vs_rfem_500/shared/tests/fixtures/*.npz
 *.pt
 *.pth
 *.ckpt
@@ -52,5 +52,8 @@ Thumbs.db
 
 # Keep downloaded archives local. Only the curated plots are tracked.
 .artifacts/
-!experiments/**/results/plots/**/*.png
-!experiments/**/results/plots/*.png
+!TRDP2_Explanation_Evaluation/**/results/plots/**/*.png
+!TRDP2_Explanation_Evaluation/**/results/plots/*.png
+
+# PDF originals are distributed in the TRDP I release.
+!TRDP1_RFEM_Foundations/**/results/**/*.png

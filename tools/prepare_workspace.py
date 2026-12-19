@@ -55,11 +55,12 @@ def configure_bert(data, dst):
     return data
 
 
-def supply_images(folder, manifest, work):
+def supply_images(folder, manifest, work, image_root=None):
     """Copy only the images named by the manifest, checking each input first."""
     with manifest.open(encoding="utf-8-sig", newline="") as stream:
         for record in csv.DictReader(stream):
-            target = below(work, manifest.parent.parent / record["image_path"])
+            base = image_root if image_root is not None else manifest.parent.parent
+            target = below(work, base / record["image_path"])
             src = below(folder, target.name)
             data = src.read_bytes()
             if hashlib.sha256(data).hexdigest() != record["sha256"]:
@@ -69,7 +70,7 @@ def supply_images(folder, manifest, work):
                 output.write(data)
 
 
-def prepare(name, sst2=None, trdp1=None, coco_images=None, pilot_images=None):
+def prepare(name, sst2=None, trdp1=None, coco_images=None, pilot_images=None, trdp1_images=None):
     if not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_-]*", name):
         raise ValueError("Choose a simple run name, such as pilot_01.")
     runs = below(ROOT, ".runs")
@@ -118,6 +119,19 @@ def prepare(name, sst2=None, trdp1=None, coco_images=None, pilot_images=None):
                 f"{BERT}/abslrp_bert/logs", f"{BERT}/abslrp_bert/outputs",
                 f"{BERT}/bert_rfem_agnews/final_logs"):
         (work / sub).mkdir(parents=True, exist_ok=True)
+    # The TRDP I runners use paths relative to their original sibling directories.
+    first = work / "inputs/TRDP1"
+    (first / "input_images/images").mkdir(parents=True, exist_ok=True)
+    data = first / "sst2_quantitative_analysis/data/SST-2"
+    data.mkdir(parents=True, exist_ok=True)
+    if sst2:
+        for split in ("train.tsv", "dev.tsv"):
+            original = below(Path(sst2).resolve(), split)
+            if original.is_file():
+                (data / split).write_bytes(original.read_bytes())
+    if trdp1_images:
+        supply_images(trdp1_images.resolve(), first / "image_manifest.csv", first,
+                      image_root=first)
     if coco_images:
         manifest = work / "clip_vision_shap_500_coco/clip_vision_shap_500/data/images.csv"
         supply_images(coco_images.resolve(), manifest, work)
@@ -135,8 +149,9 @@ if __name__ == "__main__":
     parser.add_argument("--trdp1", type=Path, help="Optional original TRDP I project for provenance checks")
     parser.add_argument("--coco-images", type=Path, help="COCO val2017 JPEG directory")
     parser.add_argument("--pilot-images", type=Path, help="Directory holding I1.jpg through I10.jpg")
+    parser.add_argument("--trdp1-images", type=Path, help="TRDP I JPEGs from input_images/images")
     args = parser.parse_args()
     try:
-        prepare(args.name, args.sst2, args.trdp1, args.coco_images, args.pilot_images)
+        prepare(args.name, args.sst2, args.trdp1, args.coco_images, args.pilot_images, args.trdp1_images)
     except (OSError, ValueError) as error:
         parser.error(str(error))

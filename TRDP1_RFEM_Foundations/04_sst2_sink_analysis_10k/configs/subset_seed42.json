@@ -1,0 +1,13 @@
+{
+  "split": "train",
+  "sample_size": 10000,
+  "seed": 42,
+  "sampling": "stratified_proportional",
+  "label_counts": {
+    "0": 4422,
+    "1": 5578
+  },
+  "source_sha256": "48eac26399f8456935f81dd9e3a745c1430adb6c62e233ccfe22db4a0d15d1d1",
+  "subset_sha256": "422830240d1c2d4b16eddf6cbd35625d6b8c8ba8702414a674fe2005f11ca306",
+  "ordered_row_ids_sha256": "e7b5868ea246fa62e64d8b37a0c35f778a140be574761263d24c5f62ac0502ec"
+}
