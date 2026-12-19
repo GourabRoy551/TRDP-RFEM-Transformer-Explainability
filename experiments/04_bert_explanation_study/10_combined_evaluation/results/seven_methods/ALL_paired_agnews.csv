@@ -1,0 +1,6 @@
+dataset,comparison,first,second,n,mean_diff,ci_low,ci_high,wilcoxon_p,share_first_better,share_tied,same_texts_as_full_sample
+agnews,kernel_shap - raw_attention,kernel_shap,raw_attention,1000,0.3547365275451975,0.33836322149630166,0.36986083588392626,7.760375731896054e-160,0.955,0.0,True
+agnews,kernel_shap - meghna_rfem,kernel_shap,meghna_rfem,1000,0.3723544296628715,0.358128085431871,0.3871943627839479,1.5554939767267113e-162,0.976,0.0,True
+agnews,kernel_shap - norm_weighted,kernel_shap,norm_weighted,1000,0.34909883238343636,0.3336733418098495,0.36518917808196427,3.3718585753464454e-159,0.958,0.0,True
+agnews,kernel_shap - random_control,kernel_shap,random_control,1000,0.6155896372084358,0.6003538331156817,0.6308625547871094,3.325859118934513e-165,1.0,0.0,True
+agnews,meghna_rfem - raw_attention,meghna_rfem,raw_attention,1000,-0.017617902117674014,-0.029033187021418057,-0.006073642938553683,8.131650038578182e-06,0.447,0.0,True

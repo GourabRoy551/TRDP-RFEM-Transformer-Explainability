@@ -1,0 +1,36 @@
+{
+  "purpose": "Representative frozen evaluation sentences for CLIP Text RFEM token bars (same set as BERT)",
+  "rule": "union of the completed SHAP experiment's 5 pre-registered case studies (chosen from labels, predictions, length and IDs only) and the 6 deterministic smoke sentences (chosen from text features only); manifest order. No RFEM result was used.",
+  "shap_case_studies": [
+    "EV00003",
+    "EV00002",
+    "EV00091",
+    "EV00278",
+    "EV00001"
+  ],
+  "smoke_set": [
+    "EV00001",
+    "EV00013",
+    "EV00022",
+    "EV00025",
+    "EV00099",
+    "EV00298"
+  ],
+  "ids": [
+    "EV00001",
+    "EV00002",
+    "EV00003",
+    "EV00013",
+    "EV00022",
+    "EV00025",
+    "EV00091",
+    "EV00099",
+    "EV00278",
+    "EV00298"
+  ],
+  "shap_selection_file": "../../bert_clip_partition_shap_500/outputs/values/representative_selection.csv",
+  "shap_selection_sha256": "06f77aac8a29e6b097802c78e5c94b49d95b2304cc9b858154fda0d0849b03b6",
+  "created_utc": "2026-10-03T12:36:33+00:00",
+  "source": "bert_rfem_500\\config\\representative_sentences.json",
+  "source_sha256": "3006a78b57b61d3cbfbebe0a88c6961bc81dfc505d3b0fea0e6e397b797d148f"
+}

@@ -1,0 +1,31 @@
+{
+  "purpose": "Representative 7x7 RFEM overlays",
+  "created_utc": "2026-10-03T17:34:29+00:00",
+  "rules": {
+    "smoke_set": [
+      "COCO_000000177489",
+      "COCO_000000139260",
+      "COCO_000000489924",
+      "COCO_000000485802",
+      "COCO_000000145020",
+      "COCO_000000505573",
+      "COCO_000000298251"
+    ],
+    "first_k0_hit_nonempty": "COCO_000000449579",
+    "first_k0_miss_nonempty": "COCO_000000390555",
+    "first_k0_empty_map": "COCO_000000250766"
+  },
+  "ids": [
+    "COCO_000000177489",
+    "COCO_000000139260",
+    "COCO_000000390555",
+    "COCO_000000449579",
+    "COCO_000000250766",
+    "COCO_000000489924",
+    "COCO_000000485802",
+    "COCO_000000145020",
+    "COCO_000000505573",
+    "COCO_000000298251"
+  ],
+  "note": "smoke set is pre-registered (Prompt 07); the three extra picks depend on K=0 results and are chosen by manifest order to show a hit, a miss and an empty map"
+}

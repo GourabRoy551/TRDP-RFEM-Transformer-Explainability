@@ -1,0 +1,599 @@
+{
+  "manifest_type": "SOURCE_MANIFEST",
+  "created_utc": "2026-10-03T11:03:38+00:00",
+  "baseline_mode": "literal_trdp1",
+  "k_values": [
+    0.0,
+    0.3,
+    0.5,
+    1.0
+  ],
+  "rfem_sources": {
+    "authoritative_scripts": {
+      "bert": {
+        "path": "__TRDP1__/rfem_pipeline.py",
+        "exists": true,
+        "sha256": "f10ea65db90c9672eb2e53de9a6ed0a535150362912818013801c1e049293356",
+        "size_bytes": 30271,
+        "line_count": 699
+      },
+      "clip_text": {
+        "path": "__TRDP1__/rfem_clip_pipeline.py",
+        "exists": true,
+        "sha256": "7b0d8781e0663c51f2fb2067b8a7eee0ea9cdcf12950bacd38d236bd74e5bea5",
+        "size_bytes": 36038,
+        "line_count": 842
+      },
+      "clip_vision": {
+        "path": "__TRDP1__/rfem_clip_vision_pipeline.py",
+        "exists": true,
+        "sha256": "19767725c6b2e11682c54e35691f581f08e25e3f250c9546319ff374cfe51169",
+        "size_bytes": 41229,
+        "line_count": 959
+      }
+    },
+    "context_document": {
+      "path": "__TRDP1__/context.md",
+      "exists": true,
+      "sha256": "ec60f2b5bc0c92a736d02ed6819cdba245bddfc95196df91863253eb3b4f35f4",
+      "size_bytes": 50984,
+      "line_count": 939
+    },
+    "snapshot_dir": "__WORK__/rfem_500_experiments/references/trdp1_snapshot",
+    "snapshot_sha256sums": "__WORK__/rfem_500_experiments/references/trdp1_snapshot/SHA256SUMS",
+    "excluded_non_primary_scripts": [
+      "__TRDP1__/rfem_bert_sink_aware.py",
+      "__TRDP1__/rfem_bert_grad_weighted.py",
+      "__TRDP1__/rfem_clip_text_sink_aware.py",
+      "__TRDP1__/rfem_clip_vision_sink_aware.py"
+    ]
+  },
+  "input_manifests": {
+    "sentences": {
+      "path": "__WORK__/bert_clip_partition_shap_500/data/evaluation_500.csv",
+      "exists": true,
+      "sha256": "61163db6cef66452b90b74cbe0c20b40bd62acf78f3d27d41e7298b630cd25ac",
+      "size_bytes": 134472,
+      "line_count": 501,
+      "rows": 500,
+      "class_counts": {
+        "NEG": 250,
+        "POS": 250
+      },
+      "first_id": "EV00001",
+      "last_id": "EV00500",
+      "sentence_order_sha256": "d613c2281938796c2e699194d6331104a3ebf73b7a1415de2222c5206a02aa65",
+      "all_checks_passed": true
+    },
+    "sentences_source_manifest": {
+      "path": "__WORK__/bert_clip_partition_shap_500/data/dataset_manifest.json",
+      "exists": true,
+      "sha256": "fcf182c4865a1ca6de368ae06ade38022e57413a3bda9362cdea0936042251ef",
+      "size_bytes": 2585,
+      "line_count": 60
+    },
+    "images": {
+      "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500/data/images.csv",
+      "exists": true,
+      "sha256": "114e2d9cf13b8ec3b418d357b2193779c5ed968443e6fc4f8fff8c874c916c19",
+      "size_bytes": 60040,
+      "line_count": 501,
+      "rows": 500,
+      "first_id": "COCO_000000177489",
+      "last_id": "COCO_000000570782",
+      "image_order_sha256": "e43168fd9b6af71c48b462f73f523264ddc8e8e9b65131e6990ea64420e674b4",
+      "image_content_sha256": "e63f8519544419f23a5e145cd4e0c13c3ed1acb0950ec791a26b003451a16d3c",
+      "images_base_dir": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500",
+      "all_checks_passed": true
+    }
+  },
+  "metric_implementations": {
+    "text_shap_experiment": {
+      "config": {
+        "path": "__WORK__/bert_clip_partition_shap_500/config.json",
+        "exists": true,
+        "sha256": "1fb6d0ed023b8b470adc4a74832c1c3df8dbab9ddc00d5da86b31069a298f23a",
+        "size_bytes": 5668,
+        "line_count": 112
+      },
+      "src": {
+        "__init__.py": {
+          "path": "__WORK__/bert_clip_partition_shap_500/src/__init__.py",
+          "exists": true,
+          "sha256": "33f9b6d4492eeb6cefcc6ed4e627b5905c4913f5a62de02773244a3429014425",
+          "size_bytes": 83,
+          "line_count": 1
+        },
+        "bert_backend.py": {
+          "path": "__WORK__/bert_clip_partition_shap_500/src/bert_backend.py",
+          "exists": true,
+          "sha256": "34af8b4940d82baccd07132423b9694529a904cc3dea5fcb164762da734b160d",
+          "size_bytes": 5050,
+          "line_count": 118
+        },
+        "clip_backend.py": {
+          "path": "__WORK__/bert_clip_partition_shap_500/src/clip_backend.py",
+          "exists": true,
+          "sha256": "fda57b61dedbc321cca64ce85eee044510aad57a274dea1787d72e4135e05a4e",
+          "size_bytes": 5808,
+          "line_count": 132
+        },
+        "data_validation.py": {
+          "path": "__WORK__/bert_clip_partition_shap_500/src/data_validation.py",
+          "exists": true,
+          "sha256": "1c64877b836e75c0f268160566f0c2c6bf4735536dcf4c84fce7c6e1c20deee5",
+          "size_bytes": 7683,
+          "line_count": 171
+        },
+        "evaluation_metrics.py": {
+          "path": "__WORK__/bert_clip_partition_shap_500/src/evaluation_metrics.py",
+          "exists": true,
+          "sha256": "6757a52bd5e496b9ce5ca493212371e20b1d7fe90a42fe13ea139241fe7c4e3a",
+          "size_bytes": 11215,
+          "line_count": 258
+        },
+        "faithfulness.py": {
+          "path": "__WORK__/bert_clip_partition_shap_500/src/faithfulness.py",
+          "exists": true,
+          "sha256": "723732e23f4754d0514d966754662d0680d3979293714d5a4385f8cfc85cad51",
+          "size_bytes": 5969,
+          "line_count": 132
+        },
+        "io_utils.py": {
+          "path": "__WORK__/bert_clip_partition_shap_500/src/io_utils.py",
+          "exists": true,
+          "sha256": "c5b775b5062702f95deaba334f91fc71a3f55cb6b1195d814864832dc991083a",
+          "size_bytes": 5814,
+          "line_count": 182
+        },
+        "model_outputs.py": {
+          "path": "__WORK__/bert_clip_partition_shap_500/src/model_outputs.py",
+          "exists": true,
+          "sha256": "42aa5e8e74b68cd782f5982254b366db5f05805d1851d2c3e29109996c4539ef",
+          "size_bytes": 4523,
+          "line_count": 117
+        },
+        "partition_shap.py": {
+          "path": "__WORK__/bert_clip_partition_shap_500/src/partition_shap.py",
+          "exists": true,
+          "sha256": "60e64729a6e1a7400e1633b779d65693ab14b8f8749646d989a2b2ef8cac24ac",
+          "size_bytes": 3774,
+          "line_count": 92
+        },
+        "plotting.py": {
+          "path": "__WORK__/bert_clip_partition_shap_500/src/plotting.py",
+          "exists": true,
+          "sha256": "1a5eb349aec09ca4a279e7e289f98ad754523c56402e24c75b797aeb0b64a0a0",
+          "size_bytes": 28649,
+          "line_count": 477
+        },
+        "report_builder.py": {
+          "path": "__WORK__/bert_clip_partition_shap_500/src/report_builder.py",
+          "exists": true,
+          "sha256": "5cdf4cb6e1a504ef6cfc8464f0bbfa3418435c32f5611d3f6ea087911a2285db",
+          "size_bytes": 62899,
+          "line_count": 852
+        },
+        "representative_selection.py": {
+          "path": "__WORK__/bert_clip_partition_shap_500/src/representative_selection.py",
+          "exists": true,
+          "sha256": "4cf95ab25b5f00818fcd06386befb852132b76efa73110f5a1f832dbd3a059a7",
+          "size_bytes": 4954,
+          "line_count": 107
+        },
+        "run_experiment.py": {
+          "path": "__WORK__/bert_clip_partition_shap_500/src/run_experiment.py",
+          "exists": true,
+          "sha256": "b78d8051b4ae1839edb1001a5f2687da3f4dce3fa97fee47b2fc2b54031b91b6",
+          "size_bytes": 56661,
+          "line_count": 1008
+        },
+        "whole_word_masker.py": {
+          "path": "__WORK__/bert_clip_partition_shap_500/src/whole_word_masker.py",
+          "exists": true,
+          "sha256": "105021aae041c4b4f4a6e37563b13e111993884b715cbd06334e788e26a571e4",
+          "size_bytes": 7901,
+          "line_count": 184
+        },
+        "word_bar_plots.py": {
+          "path": "__WORK__/bert_clip_partition_shap_500/src/word_bar_plots.py",
+          "exists": true,
+          "sha256": "0ffa4e7a62782fce0d272e3dba27afd36942eb116a8ac5e235b547388dd48788",
+          "size_bytes": 10208,
+          "line_count": 182
+        }
+      },
+      "role": "whole-word masker (whole_word_masker.py), backends (bert_backend.py, clip_backend.py), per-sentence deletion AOPC (faithfulness.py), frozen CLIP prompt ensemble (config.json)"
+    },
+    "text_faithfulness_metrics": {
+      "config": {
+        "path": "__WORK__/bert_clip_shap_faithfulness_metrics/config.json",
+        "exists": true,
+        "sha256": "315521c28daa444b9a6dee69809e60bc23b80cdeb3ca1cccaf2d0c23298f400d",
+        "size_bytes": 2513,
+        "line_count": 30
+      },
+      "src": {
+        "metrics_core.py": {
+          "path": "__WORK__/bert_clip_shap_faithfulness_metrics/src/metrics_core.py",
+          "exists": true,
+          "sha256": "647e2bb6634b3fd96e9aed586c92a944217c85ad0d6bafbead5e6a0f812b5377",
+          "size_bytes": 3978,
+          "line_count": 88
+        },
+        "rationale_reference.py": {
+          "path": "__WORK__/bert_clip_shap_faithfulness_metrics/src/rationale_reference.py",
+          "exists": true,
+          "sha256": "962485bcff075a3999734ec7d3f9f10e09c2f24221fd150383fa6b2244657593",
+          "size_bytes": 4353,
+          "line_count": 89
+        },
+        "run_metrics.py": {
+          "path": "__WORK__/bert_clip_shap_faithfulness_metrics/src/run_metrics.py",
+          "exists": true,
+          "sha256": "496794b93e147c46cd9f9df8d0fccd6829e55c5ab0944a6a773079044f375261",
+          "size_bytes": 28507,
+          "line_count": 515
+        },
+        "source_link.py": {
+          "path": "__WORK__/bert_clip_shap_faithfulness_metrics/src/source_link.py",
+          "exists": true,
+          "sha256": "1ba97808d616ce1db1e8cdcaa6c982792fa5533a7c94f8c3c8459d5b24871db3",
+          "size_bytes": 1454,
+          "line_count": 41
+        }
+      },
+      "role": "comprehensiveness, sufficiency, deletion AOPC, SST lexical-proxy rationale P/R/F1 (metrics_core.py, rationale_reference.py, run_metrics.py)"
+    },
+    "sst_lexical_proxy_reference_data": {
+      "dictionary": {
+        "path": "__SST2__/original/dictionary.txt",
+        "exists": true,
+        "sha256": "8da840d32a21b453da7100ee1799b0c46ac68d4d2b727948ec29a683d464b20d",
+        "size_bytes": 12010637,
+        "line_count": 239232
+      },
+      "sentiment_labels": {
+        "path": "__SST2__/original/sentiment_labels.txt",
+        "exists": true,
+        "sha256": "20cbb150106bf334304a6f2076644eb7e1d8e17c7cd3d2d347e72bcaa2b4d322",
+        "size_bytes": 3263577,
+        "line_count": 239233
+      },
+      "sst2_dev": {
+        "path": "__SST2__/dev.tsv",
+        "exists": true,
+        "sha256": "54a9c12c77e402fc14d6a66a506f24d999f596b0176eb777c972cccc2f9cc4b0",
+        "size_bytes": 94931,
+        "line_count": 873
+      }
+    },
+    "vision_shap_experiment": {
+      "config": {
+        "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500/config.json",
+        "exists": true,
+        "sha256": "2293f3449310ace392263b857784d7a27c09e9c699d12878fce416113804a7d9",
+        "size_bytes": 881,
+        "line_count": 29
+      },
+      "src": {
+        "evaluate_faithfulness.py": {
+          "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500/src/evaluate_faithfulness.py",
+          "exists": true,
+          "sha256": "e7e6698654612d9d6b50a3d5111bb98e4e12c4395a61d47ea5d435173f10b72d",
+          "size_bytes": 6037,
+          "line_count": 144
+        },
+        "make_plots.py": {
+          "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500/src/make_plots.py",
+          "exists": true,
+          "sha256": "9fd5a6bb4cadf14e805138f494462f695e60340fc8c178b6322e42303e8db4c3",
+          "size_bytes": 19015,
+          "line_count": 391
+        },
+        "model_wrapper.py": {
+          "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500/src/model_wrapper.py",
+          "exists": true,
+          "sha256": "c2549f50979c44fa59277f7eceef5f07251da3e3873bb5fd7427caecacf2c726",
+          "size_bytes": 5389,
+          "line_count": 125
+        },
+        "patch_aggregation.py": {
+          "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500/src/patch_aggregation.py",
+          "exists": true,
+          "sha256": "25ab79606b48770d869c7111af2ed2d245d92b9ca39bd01e461f1db9756fd935",
+          "size_bytes": 3996,
+          "line_count": 101
+        },
+        "run_shap.py": {
+          "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500/src/run_shap.py",
+          "exists": true,
+          "sha256": "3e302b857196f9c28c59dddee10c1bb81c3769ba5fd65b0482a065e68f39e32e",
+          "size_bytes": 32159,
+          "line_count": 583
+        }
+      },
+      "role": "CLIP image preprocessing, box blur / patch masking (model_wrapper.py, patch_aggregation.py, evaluate_faithfulness.py)"
+    },
+    "vision_faithfulness_metrics": {
+      "config": {
+        "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/config.json",
+        "exists": true,
+        "sha256": "0346c5e8768b4e261bea6571d1bf48a627bd233e1b646ab585eae8ce02663669",
+        "size_bytes": 2102,
+        "line_count": 27
+      },
+      "src": {
+        "annotation_common.py": {
+          "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/src/annotation_common.py",
+          "exists": true,
+          "sha256": "f3592a4bcaaca96f29af009f3c35395d713d9ed45030787376fdf5cac9326414",
+          "size_bytes": 2848,
+          "line_count": 64
+        },
+        "curve_plots.py": {
+          "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/src/curve_plots.py",
+          "exists": true,
+          "sha256": "c4cb2d0798a573be05a8bd4cca03b121e6aa797495c5a64ddeaa49e70b50bd3c",
+          "size_bytes": 10535,
+          "line_count": 203
+        },
+        "draft_annotation_boxes.py": {
+          "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/src/draft_annotation_boxes.py",
+          "exists": true,
+          "sha256": "04f198167acc4f3b2e896f3d2ed16449a397a7d9d84b0a17325b5c56c5768096",
+          "size_bytes": 7339,
+          "line_count": 157
+        },
+        "pointing_geometry.py": {
+          "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/src/pointing_geometry.py",
+          "exists": true,
+          "sha256": "e4507beace840b8b6f994699ee94dca28d57eb70984e02f18c4c8557e7118d27",
+          "size_bytes": 1275,
+          "line_count": 26
+        },
+        "render_annotation_review.py": {
+          "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/src/render_annotation_review.py",
+          "exists": true,
+          "sha256": "9708f0da8eb05b38f698d16960906c20708e0be78ff0018f89b085f957693444",
+          "size_bytes": 4697,
+          "line_count": 101
+        },
+        "review_priority.py": {
+          "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/src/review_priority.py",
+          "exists": true,
+          "sha256": "417c44b23e1199ccad98a1e78a50d484852371ab9e3a670611764f55c97a46ef",
+          "size_bytes": 3922,
+          "line_count": 87
+        },
+        "run_vision_metrics.py": {
+          "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/src/run_vision_metrics.py",
+          "exists": true,
+          "sha256": "90e4999c3ece2ae75c74c3537a4bb90bbc8c59ca8fbe037cb08ce27c52693a24",
+          "size_bytes": 32108,
+          "line_count": 555
+        },
+        "source_link.py": {
+          "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/src/source_link.py",
+          "exists": true,
+          "sha256": "4fe75c128d8fb35634cbb04f3920f1b958c180854baee2054ee6fd4868c09bb9",
+          "size_bytes": 1452,
+          "line_count": 41
+        },
+        "validate_annotations.py": {
+          "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/src/validate_annotations.py",
+          "exists": true,
+          "sha256": "fe762ce1d6486f8bf247077fd4ae4f41a68125235edbd492551eaa3cdc796515",
+          "size_bytes": 6781,
+          "line_count": 152
+        },
+        "vision_metrics.py": {
+          "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/src/vision_metrics.py",
+          "exists": true,
+          "sha256": "20199005559ff1504eb445ca26361311311a556f7e5e40a7b971c0f0582e5326",
+          "size_bytes": 3791,
+          "line_count": 76
+        }
+      },
+      "pointing_game_boxes": {
+        "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/annotations/pointing_game_boxes.csv",
+        "exists": true,
+        "sha256": "a5725be18b5f145ef1afc1c665a182363c89cbb7b636223a318ca65d8dd80067",
+        "size_bytes": 293342,
+        "line_count": 1182
+      },
+      "pointing_game_boxes_sha256_file": {
+        "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/annotations/pointing_game_boxes.sha256",
+        "exists": true,
+        "sha256": "8f89ef53da2984f112c7cb4593f0d9d77a8878564d0bce4fd6b9b1d95bf2e070",
+        "size_bytes": 91
+      },
+      "role": "deletion/insertion AUC, AOPC, pointing game 15 px and strict 0 px (vision_metrics.py, pointing_geometry.py, run_vision_metrics.py)"
+    }
+  },
+  "shap_reference_results": {
+    "text_per_sentence_metrics": {
+      "path": "__WORK__/bert_clip_shap_faithfulness_metrics/outputs/per_sentence_metrics.csv",
+      "exists": true,
+      "sha256": "09089fc896af6be8890b5a5246afe46d3b72142241143d9e7787b8835536a185",
+      "size_bytes": 750683,
+      "line_count": 1001
+    },
+    "text_comparison_table": {
+      "path": "__WORK__/bert_clip_shap_faithfulness_metrics/outputs/comparison_table.csv",
+      "exists": true,
+      "sha256": "980ec834349ecce5f8ae68acb1ba645fbb821e34aa9f2befc2d8da31d6114113",
+      "size_bytes": 512,
+      "line_count": 7
+    },
+    "text_metric_checks": {
+      "path": "__WORK__/bert_clip_shap_faithfulness_metrics/outputs/checks.json",
+      "exists": true,
+      "sha256": "04c6505981c2ffe496fb1852bbc692904c787a845358b4f60757a5b75586c0e6",
+      "size_bytes": 6340,
+      "line_count": 171
+    },
+    "bert_shap_records": {
+      "path": "__WORK__/bert_clip_partition_shap_500/outputs/checkpoints/bert_shap_records.jsonl",
+      "exists": true,
+      "sha256": "95b60533d0ad24027b60ede9e29229c792d0aba25920e36a91bb3e3080fb3134",
+      "size_bytes": 10075924
+    },
+    "clip_shap_records": {
+      "path": "__WORK__/bert_clip_partition_shap_500/outputs/checkpoints/clip_shap_records.jsonl",
+      "exists": true,
+      "sha256": "b9e0ce199466357b5883dd5057b6c514e4966b5909ca26b238f98653d684dbb0",
+      "size_bytes": 10391167
+    },
+    "vision_per_image_metrics": {
+      "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/outputs/per_image_metrics.csv",
+      "exists": true,
+      "sha256": "1dbd244625bc5c7ec1fb0fbaa94d1ecec0ba9f9db4952efd7a7e4ff26bfe4546",
+      "size_bytes": 158847,
+      "line_count": 501
+    },
+    "vision_curve_points": {
+      "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/outputs/curve_points.csv",
+      "exists": true,
+      "sha256": "881c213d275a956429d0d1859df59dffb70bd1b6bb95fbadd90744f1448de03e",
+      "size_bytes": 2507453,
+      "line_count": 25001
+    },
+    "vision_summary_table": {
+      "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/outputs/summary_table.csv",
+      "exists": true,
+      "sha256": "a5ea3286af1acc59df47ffd768315602ac23e1275b615dec6ecfe85f8b0ca8dd",
+      "size_bytes": 213,
+      "line_count": 6
+    },
+    "vision_metric_checks": {
+      "path": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/outputs/checks.json",
+      "exists": true,
+      "sha256": "d2091403143bfdf2770bb672691417a331ce9dea3f1395ebe073765cd0e8d011",
+      "size_bytes": 416997,
+      "line_count": 11615
+    }
+  },
+  "models": {
+    "bert": {
+      "name_or_path": "textattack/bert-base-uncased-SST-2",
+      "cache_dir": "__HOME__/.cache/huggingface/hub/models--textattack--bert-base-uncased-SST-2",
+      "resolved_revision": "95f0f6f859b35c8ff0863ae3cd4e2dbc702c0ae2",
+      "snapshot_dir": "__HOME__/.cache/huggingface/hub/models--textattack--bert-base-uncased-SST-2/snapshots/95f0f6f859b35c8ff0863ae3cd4e2dbc702c0ae2",
+      "snapshot_files": {
+        "config.json": {
+          "path": "__HOME__/.cache/huggingface/hub/models--textattack--bert-base-uncased-SST-2/snapshots/95f0f6f859b35c8ff0863ae3cd4e2dbc702c0ae2/config.json",
+          "exists": true,
+          "sha256": "fb392f463c937e6a30af65e44ab8edcb080a39b9c102e09cd8f266d431dc24c4",
+          "size_bytes": 477,
+          "line_count": 20
+        },
+        "pytorch_model.bin": {
+          "path": "__HOME__/.cache/huggingface/hub/models--textattack--bert-base-uncased-SST-2/snapshots/95f0f6f859b35c8ff0863ae3cd4e2dbc702c0ae2/pytorch_model.bin",
+          "exists": true,
+          "sha256": "a5f7d1b5618ba58907379af830ee895c8800e3b381286b13d07d90aaf204dc40",
+          "size_bytes": 437985387
+        },
+        "special_tokens_map.json": {
+          "path": "__HOME__/.cache/huggingface/hub/models--textattack--bert-base-uncased-SST-2/snapshots/95f0f6f859b35c8ff0863ae3cd4e2dbc702c0ae2/special_tokens_map.json",
+          "exists": true,
+          "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+          "size_bytes": 112,
+          "line_count": 1
+        },
+        "tokenizer_config.json": {
+          "path": "__HOME__/.cache/huggingface/hub/models--textattack--bert-base-uncased-SST-2/snapshots/95f0f6f859b35c8ff0863ae3cd4e2dbc702c0ae2/tokenizer_config.json",
+          "exists": true,
+          "sha256": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+          "size_bytes": 48,
+          "line_count": 1
+        },
+        "vocab.txt": {
+          "path": "__HOME__/.cache/huggingface/hub/models--textattack--bert-base-uncased-SST-2/snapshots/95f0f6f859b35c8ff0863ae3cd4e2dbc702c0ae2/vocab.txt",
+          "exists": true,
+          "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+          "size_bytes": 231508,
+          "line_count": 30522
+        }
+      },
+      "other_cached_refs_not_used": {
+        "refs/pr/2": "205ffbd1bc5c5b89802266f4948a601f53556b00"
+      },
+      "weights_file_used": "pytorch_model.bin (refs/main snapshot has no model.safetensors)"
+    },
+    "clip": {
+      "name_or_path": "openai/clip-vit-base-patch32",
+      "cache_dir": "__HOME__/.cache/huggingface/hub/models--openai--clip-vit-base-patch32",
+      "resolved_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "snapshot_dir": "__HOME__/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "snapshot_files": {
+        "config.json": {
+          "path": "__HOME__/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/config.json",
+          "exists": true,
+          "sha256": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
+          "size_bytes": 4186,
+          "line_count": 157
+        },
+        "merges.txt": {
+          "path": "__HOME__/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/merges.txt",
+          "exists": true,
+          "sha256": "f526393189112391ce6f9795d4695f704121ce452c3aad1f5335cc41337eba85",
+          "size_bytes": 524657,
+          "line_count": 48895
+        },
+        "preprocessor_config.json": {
+          "path": "__HOME__/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/preprocessor_config.json",
+          "exists": true,
+          "sha256": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd",
+          "size_bytes": 316,
+          "line_count": 19
+        },
+        "pytorch_model.bin": {
+          "path": "__HOME__/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/pytorch_model.bin",
+          "exists": true,
+          "sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+          "size_bytes": 605247071
+        },
+        "special_tokens_map.json": {
+          "path": "__HOME__/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/special_tokens_map.json",
+          "exists": true,
+          "sha256": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf",
+          "size_bytes": 389,
+          "line_count": 1
+        },
+        "tokenizer.json": {
+          "path": "__HOME__/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer.json",
+          "exists": true,
+          "sha256": "b556ac8c99757ffb677208af34bc8c6721572114111a6e0aaf5fa69ff0b8d842",
+          "size_bytes": 2224041,
+          "line_count": 98393
+        },
+        "tokenizer_config.json": {
+          "path": "__HOME__/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/tokenizer_config.json",
+          "exists": true,
+          "sha256": "34b7336e4bee12e0a9730eaf5189f582ef3c3eea5027f65730e5717256755aad",
+          "size_bytes": 592,
+          "line_count": 1
+        },
+        "vocab.json": {
+          "path": "__HOME__/.cache/huggingface/hub/models--openai--clip-vit-base-patch32/snapshots/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268/vocab.json",
+          "exists": true,
+          "sha256": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363",
+          "size_bytes": 862328,
+          "line_count": 1
+        }
+      },
+      "other_cached_refs_not_used": {
+        "refs/pr/66": "c237dc49a33fc61debc9276459120b7eac67e7ef"
+      },
+      "weights_file_used": "pytorch_model.bin (refs/main snapshot has no model.safetensors)"
+    }
+  },
+  "spec_lock": {
+    "path": "__WORK__/rfem_500_experiments/SPEC_LOCK.json",
+    "exists": true,
+    "sha256": "3d8d365f2eb952587c4f4f0e7783097db3717a4d3540b360e4ba4a91f2bf1a26",
+    "size_bytes": 13764,
+    "line_count": 151
+  }
+}

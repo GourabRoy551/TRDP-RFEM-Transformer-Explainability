@@ -1,0 +1,105 @@
+{
+  "purpose": "CLIP Vision smoke set (deterministic; manifest and approved boxes only)",
+  "created_utc": "2026-10-03T16:36:35+00:00",
+  "source": "data/images.csv",
+  "source_sha256": "114e2d9cf13b8ec3b418d357b2193779c5ed968443e6fc4f8fff8c874c916c19",
+  "boxes": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/annotations/pointing_game_boxes.csv",
+  "boxes_sha256": "a5725be18b5f145ef1afc1c665a182363c89cbb7b636223a318ca65d8dd80067",
+  "rules": [
+    "first_manifest_image",
+    "second_manifest_image",
+    "most_landscape",
+    "most_portrait",
+    "most_square",
+    "smallest_target",
+    "off_centre_target"
+  ],
+  "ids": [
+    "COCO_000000177489",
+    "COCO_000000139260",
+    "COCO_000000489924",
+    "COCO_000000485802",
+    "COCO_000000145020",
+    "COCO_000000505573",
+    "COCO_000000298251"
+  ],
+  "picks": [
+    {
+      "criterion": "first_manifest_image",
+      "image_id": "COCO_000000177489",
+      "row_index": 0,
+      "width": 640,
+      "height": 478,
+      "aspect_ratio": 1.3389121338912133,
+      "n_boxes": 2,
+      "target_area_fraction": 0.6226140618462342,
+      "target_offset_from_crop_centre": 0.14089519270346743
+    },
+    {
+      "criterion": "second_manifest_image",
+      "image_id": "COCO_000000139260",
+      "row_index": 1,
+      "width": 640,
+      "height": 388,
+      "aspect_ratio": 1.6494845360824741,
+      "n_boxes": 1,
+      "target_area_fraction": 0.9740463917525773,
+      "target_offset_from_crop_centre": 0.011292851778091133
+    },
+    {
+      "criterion": "most_square",
+      "image_id": "COCO_000000489924",
+      "row_index": 13,
+      "width": 612,
+      "height": 612,
+      "aspect_ratio": 1.0,
+      "n_boxes": 1,
+      "target_area_fraction": 0.6697491354820796,
+      "target_offset_from_crop_centre": 0.1160547207298451
+    },
+    {
+      "criterion": "smallest_target",
+      "image_id": "COCO_000000485802",
+      "row_index": 48,
+      "width": 426,
+      "height": 640,
+      "aspect_ratio": 0.665625,
+      "n_boxes": 1,
+      "target_area_fraction": 0.0010213901115023471,
+      "target_offset_from_crop_centre": 0.5519780748584348
+    },
+    {
+      "criterion": "off_centre_target",
+      "image_id": "COCO_000000145020",
+      "row_index": 79,
+      "width": 640,
+      "height": 361,
+      "aspect_ratio": 1.7728531855955678,
+      "n_boxes": 11,
+      "target_area_fraction": 0.06844100458795013,
+      "target_offset_from_crop_centre": 1.1680033930904203
+    },
+    {
+      "criterion": "most_portrait",
+      "image_id": "COCO_000000505573",
+      "row_index": 96,
+      "width": 359,
+      "height": 640,
+      "aspect_ratio": 0.5609375,
+      "n_boxes": 1,
+      "target_area_fraction": 0.8829328051009748,
+      "target_offset_from_crop_centre": 0.10831273081907812
+    },
+    {
+      "criterion": "most_landscape",
+      "image_id": "COCO_000000298251",
+      "row_index": 498,
+      "width": 640,
+      "height": 159,
+      "aspect_ratio": 4.0251572327044025,
+      "n_boxes": 9,
+      "target_area_fraction": 0.08536323801100631,
+      "target_offset_from_crop_centre": 0.38156558087954145
+    }
+  ]
+}

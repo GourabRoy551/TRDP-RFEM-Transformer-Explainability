@@ -1,0 +1,104 @@
+{
+  "purpose": "CLIP Text smoke set = the BERT smoke set (Prompt 05: same frozen smoke sentences as BERT)",
+  "source": "bert_rfem_500\\config\\smoke_set.json",
+  "source_sha256": "97f441171967c441eb96a195ee3a79b02aa772a886c70c1d3cb260d4257e8c89",
+  "created_utc": "2026-10-03T12:15:44+00:00",
+  "criteria": [
+    "first_manifest_row",
+    "shortest_neg",
+    "longest_pos",
+    "most_subword_units",
+    "most_punctuation_with_clitic",
+    "contrastive_but"
+  ],
+  "ids": [
+    "EV00001",
+    "EV00013",
+    "EV00022",
+    "EV00025",
+    "EV00099",
+    "EV00298"
+  ],
+  "picks": [
+    {
+      "criterion": "first_manifest_row",
+      "sentence_id": "EV00001",
+      "row_index": 0,
+      "gold_label": "NEG",
+      "n_content": 15,
+      "n_multi_piece": 0,
+      "n_punct": 1,
+      "has_clitic": false,
+      "contrast_markers": [],
+      "n_tokens": 18
+    },
+    {
+      "criterion": "contrastive_but",
+      "sentence_id": "EV00013",
+      "row_index": 12,
+      "gold_label": "NEG",
+      "n_content": 19,
+      "n_multi_piece": 2,
+      "n_punct": 2,
+      "has_clitic": false,
+      "contrast_markers": [
+        "but"
+      ],
+      "n_tokens": 26
+    },
+    {
+      "criterion": "most_subword_units",
+      "sentence_id": "EV00022",
+      "row_index": 21,
+      "gold_label": "NEG",
+      "n_content": 30,
+      "n_multi_piece": 8,
+      "n_punct": 3,
+      "has_clitic": true,
+      "contrast_markers": [],
+      "n_tokens": 53
+    },
+    {
+      "criterion": "most_punctuation_with_clitic",
+      "sentence_id": "EV00025",
+      "row_index": 24,
+      "gold_label": "POS",
+      "n_content": 33,
+      "n_multi_piece": 5,
+      "n_punct": 7,
+      "has_clitic": true,
+      "contrast_markers": [],
+      "n_tokens": 49
+    },
+    {
+      "criterion": "longest_pos",
+      "sentence_id": "EV00099",
+      "row_index": 98,
+      "gold_label": "POS",
+      "n_content": 42,
+      "n_multi_piece": 4,
+      "n_punct": 4,
+      "has_clitic": true,
+      "contrast_markers": [
+        "but"
+      ],
+      "n_tokens": 55
+    },
+    {
+      "criterion": "shortest_neg",
+      "sentence_id": "EV00298",
+      "row_index": 297,
+      "gold_label": "NEG",
+      "n_content": 1,
+      "n_multi_piece": 0,
+      "n_punct": 1,
+      "has_clitic": false,
+      "contrast_markers": [],
+      "n_tokens": 4
+    }
+  ],
+  "labels_covered": [
+    "NEG",
+    "POS"
+  ]
+}

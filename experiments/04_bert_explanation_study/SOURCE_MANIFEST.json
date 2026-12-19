@@ -1,0 +1,36 @@
+{
+  "purpose": "Minimal exact-source comparison of original TRDP1 RFEM and Meghna RFEM",
+  "comparison_k": 0.0,
+  "files": [
+    {
+      "path": "references/trdp1/rfem_pipeline.py",
+      "role": "unchanged original TRDP1 implementation and ten sentences",
+      "sha256": "f10ea65db90c9672eb2e53de9a6ed0a535150362912818013801c1e049293356"
+    },
+    {
+      "path": "references/meghna/rfem_bert_functions.py",
+      "role": "unchanged attachment from Meghna's latest email",
+      "sha256": "cd134edb1cdbff8894be4e992f4fbdb1368a5c223e6c368af09aaaba5efbe358"
+    },
+    {
+      "path": "src/run_simple_comparison.py",
+      "role": "compatibility runner, enriched side-by-side figures, equation flowchart, and tabular outputs",
+      "sha256": "91ba1f63a7f4f56001b13e81c1327e4b18ecfd65e647ad848721a63c8f1f6345"
+    },
+    {
+      "path": "run_experiment.ps1",
+      "role": "launcher",
+      "sha256": "1de41873abbd63ea37dced094789c57c5fd926c60bf2ed508014ec7420b8d8e1"
+    },
+    {
+      "path": "README.md",
+      "role": "short usage description",
+      "sha256": "d78f4ea9279a57e93d1a358813f5e3fa04f0815d6496aefab8a28f2329421a55"
+    },
+    {
+      "path": "requirements.txt",
+      "role": "minimal dependencies",
+      "sha256": "63bbc976537e339611f5124c8bc43d01b692584244cba1aa1b01b092af9c7de2"
+    }
+  ]
+}

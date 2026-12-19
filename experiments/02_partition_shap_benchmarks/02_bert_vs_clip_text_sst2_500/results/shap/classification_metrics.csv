@@ -1,0 +1,3 @@
+model,model_name,sentences,neg_precision,neg_recall,neg_f1,neg_support,pos_precision,pos_recall,pos_f1,pos_support,accuracy,macro_f1,balanced_accuracy,true_neg,false_pos,false_neg,true_pos
+bert,textattack/bert-base-uncased-SST-2,500,0.9467213114754098,0.924,0.9352226720647773,250,0.92578125,0.948,0.9367588932806323,250,0.936,0.9359907826727047,0.9359999999999999,231,19,13,237
+clip,openai/clip-vit-base-patch32,500,0.7078189300411523,0.688,0.6977687626774847,250,0.6964980544747081,0.716,0.7061143984220907,250,0.702,0.7019415805497877,0.702,172,78,71,179

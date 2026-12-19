@@ -1,0 +1,29 @@
+{
+  "model_name": "openai/clip-vit-base-patch32",
+  "input_path": "data/images.csv",
+  "output_root": "outputs",
+  "run_name": "coco500_val2017",
+  "device": "auto",
+  "max_evals": 500,
+  "batch_size": 32,
+  "blur_kernel": 128,
+  "patch_size": 32,
+  "faithfulness_fractions": [0.1, 0.2, 0.3, 0.5],
+  "faithfulness_random_repeats": 10,
+  "seed": 42,
+  "stability_image_ids": ["COCO_000000177489"],
+  "stability_max_evals": 1000,
+  "local_files_only": true,
+  "expected_image_count": 500,
+  "expected_images_csv_sha256": "114e2d9cf13b8ec3b418d357b2193779c5ed968443e6fc4f8fff8c874c916c19",
+  "per_image_figures": "all",
+  "per_image_figure_formats": ["png", "pdf"],
+  "per_image_figure_dpi": 200,
+  "figure_page_size": 25,
+  "gate_tolerances": {
+    "additivity_residual": 1e-6,
+    "patch_conservation": 1e-9,
+    "original_score_vs_1": 1e-5,
+    "base_vs_fully_blurred": 1e-5
+  }
+}

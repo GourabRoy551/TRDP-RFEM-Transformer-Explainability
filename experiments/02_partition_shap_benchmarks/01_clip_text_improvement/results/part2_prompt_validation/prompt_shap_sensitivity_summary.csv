@@ -1,0 +1,6 @@
+family,reference_family,sentences,mean_spearman_abs_rank,mean_top_k_jaccard,mean_sign_agreement
+baseline_movie_review,balanced_diverse_ensemble,40,0.6845059256766953,0.7678571428571428,0.8427285838155404
+symmetric_review_judgement,balanced_diverse_ensemble,40,0.35112426594830676,0.6987103174603174,0.7151710397090831
+symmetric_film_quality,balanced_diverse_ensemble,40,0.4927776039649621,0.7267857142857143,0.7803343375625984
+symmetric_audience_reaction,balanced_diverse_ensemble,40,0.780874175721331,0.8261904761904761,0.8954142556316469
+balanced_diverse_ensemble,balanced_diverse_ensemble,40,1.0,1.0,1.0

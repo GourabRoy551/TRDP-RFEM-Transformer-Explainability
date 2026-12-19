@@ -1,0 +1,20 @@
+{
+  "amendment": "SPEC_AMENDMENT_01",
+  "approved_by": "author (TRDP2 project owner)",
+  "approved_on": "2026-10-03",
+  "amends": "SPEC_LOCK.json (unchanged; this file adds a named secondary analysis only)",
+  "primary_unchanged": "literal_trdp1 remains the primary baseline for every model; BERT primary filter stays binary_indicator (rfem_pipeline.py:424)",
+  "variants": {
+    "bert_value_preserving": {
+      "adapter": "bert",
+      "filter_behavior": "value_preserving",
+      "stats_region": "full_matrix",
+      "filter_equation": "A_bar_h(i,j) = A_hat_h(i,j) if A_hat_h(i,j) >= mu_h + K sigma_h else 0",
+      "shared_with_primary": ["per-head rollout", "mu_h, sigma_h, thresholds", "head weights w_h = max(A_hat_h)", "unnormalized aggregation", "CLS readout", "word aggregation", "ranking and tie-breaking", "K values"],
+      "role": "sensitivity analysis reported in separate, labelled tables; never mixed into or substituted for the primary results; no best-variant selection",
+      "label": "bert_value_preserving (sensitivity)",
+      "rationale": "SPEC_LOCK D1: the TRDP1 BERT docstring (L405-407), header (L6) and context.md §5a describe a value-preserving filter while the executable code binarizes. Survivors are identical under both filters, so empty-map and retained-word rates are identical; only the order among surviving words can differ.",
+      "core_registry": "shared/src/rfem_core.py SENSITIVITY_VARIANTS['bert_value_preserving']"
+    }
+  }
+}

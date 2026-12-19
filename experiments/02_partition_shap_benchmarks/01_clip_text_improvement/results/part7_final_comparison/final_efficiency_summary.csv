@@ -1,0 +1,4 @@
+model,mean_shap_runtime_seconds,mean_shap_model_evaluations,maximum_additivity_residual
+zero_shot_prompt,2.0094041024008766,412.342,3.5762786865234375e-07
+frozen_linear_head,1.9772439409983344,412.342,3.814697265625e-06
+bert_sst2,4.001854142200901,412.342,1.633167266845703e-05

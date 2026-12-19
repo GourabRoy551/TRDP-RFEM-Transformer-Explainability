@@ -1,0 +1,13 @@
+model,stage,method,device,per_sample_mean_s,per_sample_median_s,total_s,model_evaluations_per_sample_mean,notes
+bert,explanation_generation,SHAP (Partition),cuda,0.36650944720255213,0.33009214990306646,183.25472360127605,300.488,per-sample SHAP explanation time and model evaluations from the SHAP run
+bert,explanation_generation,RFEM (all 4 K from one pass),cpu,0.048167164000216874,0.047169649973511696,24.083582000108436,1.0,"one forward pass + rollouts; includes preprocessing, checks and (CLIP text) zero-shot scoring"
+bert,metric_rescoring,SHAP evaluation,cuda,0.021245449000038205,,10.622724500019103,9.02,metric re-scoring only (not part of explanation cost)
+bert,metric_rescoring,RFEM evaluation (4 K + SHAP harness),cuda,0.04721908299997449,,23.609541499987245,31.24,metric re-scoring of unique perturbations for all K plus the SHAP reproduction harness
+clip_text,explanation_generation,SHAP (Partition),cuda,0.2814042635937221,0.2701335500460118,140.70213179686107,300.488,per-sample SHAP explanation time and model evaluations from the SHAP run
+clip_text,explanation_generation,RFEM (all 4 K from one pass),cpu,0.06972083919495344,0.06876900000497699,34.86041959747672,1.0,"one forward pass + rollouts; includes preprocessing, checks and (CLIP text) zero-shot scoring"
+clip_text,metric_rescoring,SHAP evaluation,cuda,0.008295842399820685,,4.147921199910343,9.0,metric re-scoring only (not part of explanation cost)
+clip_text,metric_rescoring,RFEM evaluation (4 K + SHAP harness),cuda,0.02322861699992791,,11.614308499963954,16.18,metric re-scoring of unique perturbations for all K plus the SHAP reproduction harness
+clip_vision,explanation_generation,SHAP (Partition),cuda,1.2521058506025002,1.2384352999506518,626.0529253012501,500.0,per-sample SHAP explanation time and model evaluations from the SHAP run
+clip_vision,explanation_generation,RFEM (all 4 K from one pass),cpu,0.05446930539608002,0.05444890004582703,27.23465269804001,1.0,"one forward pass + rollouts; includes preprocessing, checks and (CLIP text) zero-shot scoring"
+clip_vision,metric_rescoring,SHAP evaluation,cuda,0.30396228840015826,,151.98114420007914,103.0,metric re-scoring only (not part of explanation cost)
+clip_vision,metric_rescoring,RFEM evaluation (4 K + SHAP harness),cuda,0.7563524303999729,,378.1762151999865,286.2,metric re-scoring of unique perturbations for all K plus the SHAP reproduction harness

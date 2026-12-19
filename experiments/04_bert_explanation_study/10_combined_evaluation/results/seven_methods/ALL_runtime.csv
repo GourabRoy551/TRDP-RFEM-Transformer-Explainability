@@ -1,0 +1,13 @@
+dataset,method,label,median_s_per_text_gpu,how,saved_runtime_median_s,gpu_forward_median_s
+sst2,kernel_shap,Kernel SHAP,1.170673250046093,GPU forward (50-text median) + median Kernel SHAP time (GPU coalition scoring),1.202893400011817,0.008863250026479301
+sst2,norm_weighted,Norm-weighted attention,0.010256549983750966,GPU forward (50-text median) + saved median readout,0.038437249982962385,0.008863250026479301
+sst2,raw_attention,Raw attention,0.008910650038160321,GPU forward (50-text median) + saved median readout,0.03684784998768009,0.008863250026479301
+sst2,meghna_rfem,Meghna's RFEM,0.013979100011056289,saved: own GPU forward + readout,0.013979100011056289,0.008863250026479301
+sst2,attention_rollout,Standard rollout,0.009377900045365033,GPU forward (50-text median) + saved median readout,0.03737475001253188,0.008863250026479301
+sst2,rfem_K0.0,Our RFEM (K = 0),0.013043950079008874,GPU forward (50-text median) + saved median readout,0.041268000000854954,0.008863250026479301
+agnews,kernel_shap,Kernel SHAP,2.9973625500279013,GPU forward (50-text median) + median Kernel SHAP time (GPU coalition scoring),3.047809749987209,0.0081049500149674
+agnews,norm_weighted,Norm-weighted attention,0.010122000006958771,GPU forward (50-text median) + saved median readout,0.050179700017906725,0.0081049500149674
+agnews,raw_attention,Raw attention,0.008172149944584746,GPU forward (50-text median) + saved median readout,0.05644429998937994,0.0081049500149674
+agnews,meghna_rfem,Meghna's RFEM,0.019384949933737516,saved: own GPU forward + readout,0.019384949933737516,0.0081049500149674
+agnews,attention_rollout,Standard rollout,0.009086149977520037,GPU forward (50-text median) + saved median readout,0.05738249997375533,0.0081049500149674
+agnews,rfem_K0.0,Our RFEM (K = 0),0.016425900044850936,GPU forward (50-text median) + saved median readout,0.06481675012037158,0.0081049500149674

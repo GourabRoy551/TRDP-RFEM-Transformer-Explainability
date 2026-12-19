@@ -1,0 +1,51 @@
+sentence_id,idx,label,wordpiece_tokens,sentence
+sst2_train_05667,5667,0,23,"the adventures that happen along the way seem repetitive and designed to fill time , providing no real sense of suspense "
+sst2_train_05900,5900,0,4,stale material 
+sst2_train_06247,6247,0,5,a kilt 
+sst2_train_08528,8528,0,35,"like sitting in a downtown café , overhearing a bunch of typical late-twenty-somethings natter on about nothing , and desperately wishing you could change tables "
+sst2_train_12169,12169,0,8,so bad in a major movie 
+sst2_train_13442,13442,0,6,artificial and soulless 
+sst2_train_24817,24817,0,29,the fact that the ` best part ' of the movie comes from a 60-second homage to one of demme 's good films 
+sst2_train_29025,29025,0,26,a gushy episode of `` m * a * s * h '' only this time from an asian perspective . 
+sst2_train_29447,29447,0,14,replete with the pubescent scandalous innuendo 
+sst2_train_30244,30244,0,33,"handles the nuclear crisis sequences evenly but milks drama when she should be building suspense , and drags out too many scenes toward the end that should move quickly "
+sst2_train_33616,33616,0,17,they 're stuck with a script that prevents them from firing on all cylinders 
+sst2_train_34511,34511,0,6,knucklehead 
+sst2_train_35408,35408,0,12,"unfortunately , it 's also not very good . "
+sst2_train_44145,44145,0,19,reminds at every turn of elizabeth berkley 's flopping dolphin-gasm 
+sst2_train_47017,47017,0,4,dull effects 
+sst2_train_48399,48399,0,14,have used my two hours better watching being john malkovich again 
+sst2_train_49603,49603,0,15,the bottom of the pool with an utterly incompetent conclusion 
+sst2_train_51327,51327,0,20,has all the heart of a porno flick ( but none of the sheer lust ) . 
+sst2_train_52154,52154,0,7,unlikable characters and 
+sst2_train_52701,52701,0,41,"its simplicity puts an exclamation point on the fact that this is n't something to be taken seriously , but it also wrecks any chance of the movie rising above similar fare . "
+sst2_train_52990,52990,0,6,hypermasculine 
+sst2_train_56626,56626,0,12,ararat far more demanding than it needs to be 
+sst2_train_57816,57816,0,28,who ignored it in favor of old ` juvenile delinquent ' paperbacks with titles like leather warriors and switchblade sexpot 
+sst2_train_62401,62401,0,6,a low rate annie 
+sst2_train_65656,65656,0,27,that the film idiotically uses the website feardotcom.com or the improperly hammy performance from poor stephen rea 
+sst2_train_03008,3008,1,22,by movies ' end you 'll swear you are wet in some places and feel sand creeping in others 
+sst2_train_05220,5220,1,5,great submarine stories 
+sst2_train_08830,8830,1,11,that such a talented director as chen kaige 
+sst2_train_10549,10549,1,6,"successfully blended satire , "
+sst2_train_12869,12869,1,6,fiercely clever and subtle 
+sst2_train_13209,13209,1,5,with a sensitivity 
+sst2_train_22022,22022,1,5,a marginal thumbs 
+sst2_train_24617,24617,1,34,coral reef adventure is a heavyweight film that fights a good fight on behalf of the world 's endangered reefs -- and it lets the pictures do the punching . 
+sst2_train_24807,24807,1,13,presents us with an action movie that actually has a brain 
+sst2_train_25066,25066,1,25,"a movie that both thrills the eye and , in its over-the-top way , touches the heart . "
+sst2_train_27733,27733,1,3,inspire 
+sst2_train_31230,31230,1,7,"it 's fun , "
+sst2_train_31466,31466,1,12,the best sports movie i 've ever seen . 
+sst2_train_31693,31693,1,13,a wild ride of a movie that keeps throwing fastballs 
+sst2_train_33572,33572,1,12,god is great addresses interesting matters of identity and heritage 
+sst2_train_36771,36771,1,31,"it will just as likely make you weep , and it will do so in a way that does n't make you feel like a sucker . "
+sst2_train_45946,45946,1,22,"for his first attempt at film noir , spielberg presents a fascinating but flawed look at the near future . "
+sst2_train_50000,50000,1,3,glow 
+sst2_train_50077,50077,1,6,joyful solo performance 
+sst2_train_51096,51096,1,15,deeply spiritual film taps into the meaning and consolation in afterlife communications . 
+sst2_train_52335,52335,1,4,more meaningful 
+sst2_train_53529,53529,1,6,best man '' 
+sst2_train_61006,61006,1,4,our eyes 
+sst2_train_62124,62124,1,15,can be safely recommended as a video/dvd babysitter . 
+sst2_train_65161,65161,1,9,"hence , storytelling is far more appealing "

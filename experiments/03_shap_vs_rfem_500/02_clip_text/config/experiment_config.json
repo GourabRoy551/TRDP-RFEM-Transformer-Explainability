@@ -1,0 +1,47 @@
+{
+  "experiment": "clip_text_rfem_500",
+  "created_utc": "2026-10-03T11:03:39+00:00",
+  "baseline_mode": "literal_trdp1",
+  "k_values": [
+    0.0,
+    0.3,
+    0.5,
+    1.0
+  ],
+  "k_selection": "none: all four K values are computed and reported; no best K is selected",
+  "adapter": "clip_text",
+  "filter_behavior": "value_preserving_causal",
+  "stats_region": "causal_lower_triangle_including_diagonal",
+  "readout": "row eos_pos (= T-1) of A_rfem(K), all T columns kept",
+  "layers": 12,
+  "heads": 8,
+  "model": {
+    "name_or_path": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "local_files_only": true,
+    "attn_implementation": "eager",
+    "frozen": true
+  },
+  "trdp1_reference": {
+    "script": "__TRDP1__/rfem_clip_pipeline.py",
+    "snapshot": "references/trdp1_snapshot/rfem_clip_pipeline.py",
+    "sha256": "7b0d8781e0663c51f2fb2067b8a7eee0ea9cdcf12950bacd38d236bd74e5bea5"
+  },
+  "spec_lock": {
+    "path": "SPEC_LOCK.json",
+    "sha256": "3d8d365f2eb952587c4f4f0e7783097db3717a4d3540b360e4ba4a91f2bf1a26"
+  },
+  "input": {
+    "local_copy": "data/evaluation_500.csv",
+    "sha256": "61163db6cef66452b90b74cbe0c20b40bd62acf78f3d27d41e7298b630cd25ac",
+    "manifest": "data/input_manifest.json"
+  },
+  "tie_breaking": "TRDP1 defines no ranking. Locked: stable sort by descending score, ties by ascending original index (word position for text, patch index 0..48 row-major for vision). RFEM scores are >= 0, so this equals the SHAP evaluators' |value|-descending, position-ascending rule.",
+  "empty_map": "a map is empty iff every ranked unit (content word / patch) has score exactly 0.0; empty maps are flagged and their index-order ranking is not a meaningful RFEM ranking",
+  "numerics": {
+    "dtype": "float32",
+    "reference_device": "cpu",
+    "gpu_allow_tf32": false
+  },
+  "checkpoint_interval": 25
+}

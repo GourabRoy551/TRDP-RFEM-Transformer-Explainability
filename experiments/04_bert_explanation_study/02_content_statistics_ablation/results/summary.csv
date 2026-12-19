@@ -1,0 +1,11 @@
+sentence_id,gold_label,prediction,prediction_probability,total_model_tokens,displayed_tokens,original_retained,modified_retained,original_top_token,original_top_raw_score,modified_top_token,modified_top_raw_score,same_top_token
+S1,POS,POS,0.99973792,16,13,5,10,the,1.0603321791,the,2.5350782871,yes
+S2,NEG,NEG,0.99921358,13,10,3,10,and,0.8193923235,an,2.7600431442,no
+S3,POS,POS,0.99905473,16,12,4,11,a,0.5586505532,the,2.9664423466,no
+S4,NEG,NEG,0.99931097,13,9,2,9,a,0.6269224286,a,3.8119220734,yes
+S5,POS,POS,0.99971610,15,12,6,12,and,0.7567054033,and,2.1517512798,yes
+S6,POS,POS,0.99973077,13,10,3,10,and,0.7460709810,a,2.8870072365,no
+S7,NEG,NEG,0.99936646,14,11,2,11,of,0.6783896685,and,2.9816358089,no
+S8,POS,POS,0.99903023,16,13,4,12,the,1.0050683022,the,2.6593816280,yes
+S9,NEG,NEG,0.99921691,16,13,6,11,a,0.5297735929,a,3.3153595924,yes
+S10,POS,POS,0.99977082,15,11,3,10,to,0.5711012483,and,2.7555277348,no

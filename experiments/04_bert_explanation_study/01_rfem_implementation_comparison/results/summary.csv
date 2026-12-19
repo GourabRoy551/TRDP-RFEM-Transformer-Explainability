@@ -1,0 +1,11 @@
+sentence_id,gold_label,prediction,prediction_probability,total_model_tokens,displayed_tokens,ours_tokens_retained,meghna_tokens_retained,ours_top_token,ours_top_raw_score,meghna_top_token,meghna_top_raw_score,same_top_token
+S1,POS,POS,0.99973792,16,13,5,3,the,1.0603321791,film,0.1397645026,no
+S2,NEG,NEG,0.99921358,13,10,3,4,and,0.8193923235,is,0.1217590719,no
+S3,POS,POS,0.99905473,16,12,4,4,a,0.5586505532,performances,0.1712854058,no
+S4,NEG,NEG,0.99931097,13,9,2,4,a,0.6269224286,dull,0.1321848333,no
+S5,POS,POS,0.99971610,15,12,6,4,and,0.7567054033,is,0.0616233833,no
+S6,POS,POS,0.99973077,13,10,3,1,and,0.7460709810,masterpiece,0.0633719340,no
+S7,NEG,NEG,0.99936646,14,11,2,5,of,0.6783896685,boring,0.2030577511,no
+S8,POS,POS,0.99903023,16,13,4,3,the,1.0050683022,but,0.3064331412,no
+S9,NEG,NEG,0.99921691,16,13,6,4,a,0.5297735929,betray,0.1413252801,no
+S10,POS,POS,0.99977082,15,11,3,3,to,0.5711012483,funny,0.2154209167,no

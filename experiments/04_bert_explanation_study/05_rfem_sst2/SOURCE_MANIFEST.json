@@ -1,0 +1,14 @@
+[
+  {
+    "original": "__WORK__/RFEM_BERT_explanation_study/references/trdp1/rfem_pipeline.py",
+    "copy": "01_our_rfem\\source\\rfem_pipeline.py",
+    "sha256": "F10EA65DB90C9672EB2E53DE9A6ED0A535150362912818013801C1E049293356",
+    "identical": true
+  },
+  {
+    "original": "__WORK__/RFEM_BERT_explanation_study/references/meghna/rfem_bert_functions.py",
+    "copy": "02_meghna_rfem\\source\\rfem_bert_functions.py",
+    "sha256": "CD134EDB1CDBFF8894BE4E992F4FBDB1368A5C223E6C368AF09AAABA5EFBE358",
+    "identical": true
+  }
+]

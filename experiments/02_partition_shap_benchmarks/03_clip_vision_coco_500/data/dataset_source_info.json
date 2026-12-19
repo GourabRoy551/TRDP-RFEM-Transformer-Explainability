@@ -1,0 +1,36 @@
+{
+  "phase": 2,
+  "started_utc": "2026-10-02T09:43:49+00:00",
+  "finished_utc": "2026-10-02T09:45:01+00:00",
+  "source_dataset": "COCO",
+  "source_split": "val2017",
+  "archive": {
+    "url": "http://images.cocodataset.org/zips/val2017.zip",
+    "path": "__WORK__/clip_vision_shap_500_coco/dataset_source/val2017.zip",
+    "size_bytes": 815585330,
+    "sha256": "4f7e2ccb2866ec5041993c9cf2a952bbed69647b115d0f74da7ce8f4bef82f05",
+    "md5": "442b8da7639aecaf257c1dceb8ba8c80"
+  },
+  "extraction": {
+    "archive_members": 5000,
+    "extracted_files_match_archive_sizes": true,
+    "split_dir": "__WORK__/clip_vision_shap_500_coco/dataset_source/val2017"
+  },
+  "selection": {
+    "rule": "sort val2017 filenames; numpy.random.default_rng(42).permutation; accept the first 500 valid images",
+    "seed": 42,
+    "target": 500,
+    "candidates": 5000,
+    "valid_candidates": 5000,
+    "invalid_candidates": 0,
+    "candidate_rank_of_500th_selection": 500,
+    "invalid_before_quota_filled": 0,
+    "image_size_convention": "Pillow Image.size of the stored file (no EXIF transpose), same as the SHAP loader"
+  },
+  "environment": {
+    "python_executable": "__RFEM_PYTHON__",
+    "python": "3.11.15",
+    "numpy": "2.4.6",
+    "pillow": "11.3.0"
+  }
+}

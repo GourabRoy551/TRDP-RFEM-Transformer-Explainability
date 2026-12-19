@@ -1,0 +1,41 @@
+{
+  "purpose": "Controlled RFEM ablation changing only the threshold-statistics region",
+  "comparison_k": 0.0,
+  "files": [
+    {
+      "path": "references/trdp1/rfem_pipeline.py",
+      "role": "unchanged original TRDP1 implementation and ten sentences",
+      "sha256": "f10ea65db90c9672eb2e53de9a6ed0a535150362912818013801c1e049293356"
+    },
+    {
+      "path": "src/run_controlled_ablation.py",
+      "role": "controlled ablation runner and side-by-side visualization",
+      "sha256": "74d9f3a636d9e3104c8d995997aa5c84efa91e95723d78688c26bc6514c86f5e"
+    },
+    {
+      "path": "src/run_k_sweep_ablation.py",
+      "role": "controlled ablation runner for K = 0.0, 0.3, 0.5 and 1.0",
+      "sha256": "ecf0e292d310c0733cb353484d0a02947c0aa833e1ec74e3ebcabcf4f7c46906"
+    },
+    {
+      "path": "run_experiment.ps1",
+      "role": "launcher",
+      "sha256": "98b119d4bb86937fd74f58a037399fd4ed2dcf6abf540d12030fa0cfefb3dd5c"
+    },
+    {
+      "path": "run_k_sweep.ps1",
+      "role": "four-value K-sweep launcher",
+      "sha256": "8838ef9642d4cf6caad87b6e3442fc800dc96b7071697e923db50d98309c96ef"
+    },
+    {
+      "path": "README.md",
+      "role": "experiment scope and usage",
+      "sha256": "e94670f94c19c0269bd520bccb4087dc9c5fc36926b54c262e8fdc9b3936f306"
+    },
+    {
+      "path": "requirements.txt",
+      "role": "minimal dependencies",
+      "sha256": "63bbc976537e339611f5124c8bc43d01b692584244cba1aa1b01b092af9c7de2"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "purpose": "Read-only copies of the authoritative TRDP1 RFEM scripts. Never edit.",
+  "created_utc": "2026-10-03T10:58:36+00:00",
+  "files": {
+    "rfem_pipeline.py": {
+      "model_key": "bert",
+      "source": "__TRDP1__/rfem_pipeline.py",
+      "sha256": "f10ea65db90c9672eb2e53de9a6ed0a535150362912818013801c1e049293356",
+      "size_bytes": 30271
+    },
+    "rfem_clip_pipeline.py": {
+      "model_key": "clip_text",
+      "source": "__TRDP1__/rfem_clip_pipeline.py",
+      "sha256": "7b0d8781e0663c51f2fb2067b8a7eee0ea9cdcf12950bacd38d236bd74e5bea5",
+      "size_bytes": 36038
+    },
+    "rfem_clip_vision_pipeline.py": {
+      "model_key": "clip_vision",
+      "source": "__TRDP1__/rfem_clip_vision_pipeline.py",
+      "sha256": "19767725c6b2e11682c54e35691f581f08e25e3f250c9546319ff374cfe51169",
+      "size_bytes": 41229
+    }
+  }
+}

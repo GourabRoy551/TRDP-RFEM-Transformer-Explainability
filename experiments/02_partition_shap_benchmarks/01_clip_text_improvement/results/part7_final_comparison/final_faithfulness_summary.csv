@@ -1,0 +1,4 @@
+model,mean_normalized_top_deletion_aopc,mean_normalized_random_deletion_aopc,mean_top_deletion_flip_rate,mean_random_deletion_flip_rate,mean_normalized_sufficiency_gap
+zero_shot_prompt,4.799575330674489,0.5204950682430206,0.671,0.22440000000000002,-6.513419473128975
+frozen_linear_head,3.793153023921381,-0.07419192184687068,0.674,0.15130000000000002,-4.042387721613678
+bert_sst2,1.675708564319766,0.3664842951679857,0.634,0.139,-0.3369262589818618

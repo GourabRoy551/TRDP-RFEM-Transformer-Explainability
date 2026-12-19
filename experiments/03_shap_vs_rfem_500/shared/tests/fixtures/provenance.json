@@ -1,0 +1,247 @@
+{
+  "purpose": "Golden intermediate outputs of the authoritative TRDP1 RFEM functions (literal_trdp1).",
+  "created_utc": "2026-10-03T11:12:43+00:00",
+  "generator": "shared/tests/fixtures/generate_golden_fixtures.py",
+  "generator_sha256": "da386d97c326c5560ee44d9526d91c5a443a7c469524b8254d15f7f4483c7056",
+  "trdp1_snapshot_sha256": {
+    "rfem_pipeline.py": "f10ea65db90c9672eb2e53de9a6ed0a535150362912818013801c1e049293356",
+    "rfem_clip_pipeline.py": "7b0d8781e0663c51f2fb2067b8a7eee0ea9cdcf12950bacd38d236bd74e5bea5",
+    "rfem_clip_vision_pipeline.py": "19767725c6b2e11682c54e35691f581f08e25e3f250c9546319ff374cfe51169"
+  },
+  "trdp1_functions_called": {
+    "bert": [
+      "get_attentions",
+      "attention_rollout",
+      "rfem_per_head_rollout",
+      "rfem_k_sigma_filter",
+      "rfem_aggregate_heads_weighted",
+      "rfem_extract_token_relevance"
+    ],
+    "clip_text": [
+      "get_attentions",
+      "attention_rollout",
+      "rfem_per_head_rollout",
+      "rfem_k_sigma_filter_causal",
+      "rfem_aggregate_heads_weighted",
+      "rfem_extract_token_relevance"
+    ],
+    "clip_vision": [
+      "load_image_for_clip",
+      "get_attentions",
+      "attention_rollout",
+      "rfem_per_head_rollout",
+      "rfem_k_sigma_filter",
+      "rfem_aggregate_heads_weighted",
+      "cls_row_to_patch_grid"
+    ]
+  },
+  "import_method": "snapshot copied to a temporary folder under tmp/ and imported with HF_HUB_OFFLINE=1",
+  "device": "cpu",
+  "dtype": "float32",
+  "environment": {
+    "torch": "2.14.0+cu126",
+    "transformers": "5.4.0",
+    "tokenizers": "0.22.2",
+    "numpy": "2.4.6"
+  },
+  "model_revisions": {
+    "bert": "95f0f6f859b35c8ff0863ae3cd4e2dbc702c0ae2",
+    "clip": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+  },
+  "k_values": [
+    0.0,
+    0.3,
+    0.5,
+    1.0
+  ],
+  "array_layout": {
+    "raw_attentions": "(L, H, T, T) model attention, layer order of outputs.attentions",
+    "layer_norms": "(L, H, T, T) row-normalized A + I from rfem_per_head_rollout debug capture",
+    "head_rollouts": "(H, T, T)",
+    "standard_rollout": "(T, T)",
+    "weights": "(H,)",
+    "k{i}_*": "stage outputs for k_values[i]: means, stds, thresholds (H,), filtered (H, T, T), aggregated (T, T), readout_row (T,), display_values (text) or patch_grid (7, 7)"
+  },
+  "samples": [
+    {
+      "adapter": "bert",
+      "sample_id": "S1",
+      "text": "The film is a beautiful and moving portrait of human resilience.",
+      "label": "POS",
+      "tokens": [
+        "[CLS]",
+        "the",
+        "film",
+        "is",
+        "a",
+        "beautiful",
+        "and",
+        "moving",
+        "portrait",
+        "of",
+        "human",
+        "res",
+        "##ili",
+        "##ence",
+        ".",
+        "[SEP]"
+      ],
+      "eos_pos": null,
+      "file": "bert_S1.npz",
+      "sha256": "5625f4476dc6557fa63d155cc000962c50f079dacf4ecd153fb655a3a3c827b1",
+      "size_bytes": 293899,
+      "T": 16
+    },
+    {
+      "adapter": "bert",
+      "sample_id": "S2",
+      "text": "This movie is an absolute waste of time and money.",
+      "label": "NEG",
+      "tokens": [
+        "[CLS]",
+        "this",
+        "movie",
+        "is",
+        "an",
+        "absolute",
+        "waste",
+        "of",
+        "time",
+        "and",
+        "money",
+        ".",
+        "[SEP]"
+      ],
+      "eos_pos": null,
+      "file": "bert_S2.npz",
+      "sha256": "46014315c91c1d91e95d43a7449fc02e877a00c78bdb79c3936abe85e16e6fa7",
+      "size_bytes": 196264,
+      "T": 13
+    },
+    {
+      "adapter": "bert",
+      "sample_id": "S4",
+      "text": "A dull, tedious and completely forgettable experience.",
+      "label": "NEG",
+      "tokens": [
+        "[CLS]",
+        "a",
+        "dull",
+        ",",
+        "ted",
+        "##ious",
+        "and",
+        "completely",
+        "forget",
+        "##table",
+        "experience",
+        ".",
+        "[SEP]"
+      ],
+      "eos_pos": null,
+      "file": "bert_S4.npz",
+      "sha256": "f22b0f59f49376c70b4f94a1a8d0434021b7c5bff3ba9ecfa11404898442417c",
+      "size_bytes": 196390,
+      "T": 13
+    },
+    {
+      "adapter": "clip_text",
+      "sample_id": "S1",
+      "text": "The film is a beautiful and moving portrait of human resilience.",
+      "label": "POS",
+      "tokens": [
+        "<|startoftext|>",
+        "the</w>",
+        "film</w>",
+        "is</w>",
+        "a</w>",
+        "beautiful</w>",
+        "and</w>",
+        "moving</w>",
+        "portrait</w>",
+        "of</w>",
+        "human</w>",
+        "resilience</w>",
+        ".</w>",
+        "<|endoftext|>"
+      ],
+      "eos_pos": 13,
+      "file": "clip_text_S1.npz",
+      "sha256": "56f4b0cbfb88a0b1e59a7e49f5099f6c707755917df86ad993a5769bc42571e4",
+      "size_bytes": 91681,
+      "T": 14
+    },
+    {
+      "adapter": "clip_text",
+      "sample_id": "S2",
+      "text": "This movie is an absolute waste of time and money.",
+      "label": "NEG",
+      "tokens": [
+        "<|startoftext|>",
+        "this</w>",
+        "movie</w>",
+        "is</w>",
+        "an</w>",
+        "absolute</w>",
+        "waste</w>",
+        "of</w>",
+        "time</w>",
+        "and</w>",
+        "money</w>",
+        ".</w>",
+        "<|endoftext|>"
+      ],
+      "eos_pos": 12,
+      "file": "clip_text_S2.npz",
+      "sha256": "50ef17f872625e0475b5db17d51e0ba75892426f3686a75d4351efb79d21a555",
+      "size_bytes": 80631,
+      "T": 13
+    },
+    {
+      "adapter": "clip_text",
+      "sample_id": "S4",
+      "text": "A dull, tedious and completely forgettable experience.",
+      "label": "NEG",
+      "tokens": [
+        "<|startoftext|>",
+        "a</w>",
+        "dull</w>",
+        ",</w>",
+        "te",
+        "dious</w>",
+        "and</w>",
+        "completely</w>",
+        "for",
+        "gettable</w>",
+        "experience</w>",
+        ".</w>",
+        "<|endoftext|>"
+      ],
+      "eos_pos": 12,
+      "file": "clip_text_S4.npz",
+      "sha256": "83c5fc5802190da2bc5fcb5a41600f319d3a0b6116680875acf15474023e82df",
+      "size_bytes": 80832,
+      "T": 13
+    },
+    {
+      "adapter": "clip_vision",
+      "sample_id": "I1",
+      "image_path": "__TRDP1__/input_images/images/I1.jpg",
+      "image_sha256": "bf828788d7c81aa11669dd6f43d8448a355314c19dbcb996d627d5872f413024",
+      "file": "clip_vision_I1.npz",
+      "sha256": "357467f5764aed21c702e4c9b4e6b1911ff7a571ea50532e6f212f2abb2d49a2",
+      "size_bytes": 2963163,
+      "T": 50
+    },
+    {
+      "adapter": "clip_vision",
+      "sample_id": "I2",
+      "image_path": "__TRDP1__/input_images/images/I2.jpg",
+      "image_sha256": "ae3a40e7a75d3f5174f2e7cc870bd43ba76635c5178b50c345381e752d6c7928",
+      "file": "clip_vision_I2.npz",
+      "sha256": "44133dd6a91f9108e511f2104355e8afb669d46b600655ca177f21c09d303128",
+      "size_bytes": 2947026,
+      "T": 50
+    }
+  ]
+}

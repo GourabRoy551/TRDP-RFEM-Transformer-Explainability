@@ -1,0 +1,80 @@
+{
+  "validated_utc": "2026-10-02T10:00:06+00:00",
+  "mode": "draft",
+  "csv": "__WORK__/clip_vision_shap_500_coco/clip_vision_shap_500_metrics/annotations/pointing_game_boxes.csv",
+  "csv_sha256": "5828a52a4f243102658223b4ab4a20d4ae0179a414959e9ed47f6f5616a91ae9",
+  "rows": 1181,
+  "images_with_boxes": 500,
+  "status_counts": {
+    "draft": 1181
+  },
+  "passed": true,
+  "checks": [
+    {
+      "check": "frozen Phase 2 image list unchanged",
+      "passed": true,
+      "detail": "500 images, images.csv sha256 114e2d9cf13b8ec3..."
+    },
+    {
+      "check": "no SHAP / metric output exists yet (anti-leakage)",
+      "passed": true,
+      "detail": "0 problem(s)"
+    },
+    {
+      "check": "columns are exactly the required ones",
+      "passed": true,
+      "detail": "image_id,box_id,target_object,x0,y0,x1,y1,status,note"
+    },
+    {
+      "check": "every image has at least one box (no image missing)",
+      "passed": true,
+      "detail": "0 problem(s)"
+    },
+    {
+      "check": "no unknown image ID",
+      "passed": true,
+      "detail": "0 problem(s)"
+    },
+    {
+      "check": "coordinates are finite numbers",
+      "passed": true,
+      "detail": "0 problem(s)"
+    },
+    {
+      "check": "x0 < x1 and y0 < y1",
+      "passed": true,
+      "detail": "0 problem(s)"
+    },
+    {
+      "check": "boxes lie inside image bounds",
+      "passed": true,
+      "detail": "0 problem(s)"
+    },
+    {
+      "check": "every box has a target description",
+      "passed": true,
+      "detail": "0 problem(s)"
+    },
+    {
+      "check": "box_id positive and unique within each image",
+      "passed": true,
+      "detail": "0 problem(s)"
+    },
+    {
+      "check": "one target per image (multiple boxes = instances of the same target)",
+      "passed": true,
+      "detail": "0 problem(s)"
+    },
+    {
+      "check": "every target has a box intersecting the CLIP centre crop",
+      "passed": true,
+      "detail": "0 problem(s)"
+    },
+    {
+      "check": "status is draft / approved / rejected",
+      "passed": true,
+      "detail": "0 problem(s)"
+    }
+  ],
+  "python": "__RFEM_PYTHON__"
+}

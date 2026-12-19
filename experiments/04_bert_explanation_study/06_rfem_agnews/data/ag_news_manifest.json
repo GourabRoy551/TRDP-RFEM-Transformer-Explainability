@@ -1,0 +1,83 @@
+{
+  "repo": "fancyzhx/ag_news",
+  "revision": "eb185aade064a813bc0b7f42de02595523103ca4",
+  "hub_resolved_sha": "eb185aade064a813bc0b7f42de02595523103ca4",
+  "source_url": "https://huggingface.co/datasets/fancyzhx/ag_news/tree/eb185aade064a813bc0b7f42de02595523103ca4",
+  "downloaded_utc": "2026-11-02T14:04:33.484704+00:00",
+  "huggingface_hub": "1.7.1",
+  "files": {
+    "train": {
+      "path": "data/train-00000-of-00001.parquet",
+      "sha256": "fc508d6d9868594e3da960a8cfeb63ab5a4746598b93428c224397080c1f52ee",
+      "rows": 120000,
+      "rows_per_label": {
+        "0": 30000,
+        "1": 30000,
+        "2": 30000,
+        "3": 30000
+      }
+    },
+    "test": {
+      "path": "data/test-00000-of-00001.parquet",
+      "sha256": "71de87ec66bc5737752a2502204dfa6d7fe9856ade3ea444dc6317789a4f13fb",
+      "rows": 7600,
+      "rows_per_label": {
+        "0": 1900,
+        "1": 1900,
+        "2": 1900,
+        "3": 1900
+      }
+    }
+  },
+  "readme_sha256": "0ae9549054c5eca6a2284b1a6e8505b1ec92a39613aca402336429762b544a62",
+  "label_names": {
+    "0": "World",
+    "1": "Sports",
+    "2": "Business",
+    "3": "Sci/Tech"
+  },
+  "row_ids": "zero-based row index of the pinned parquet file (AG News has no idx column)",
+  "text_field": "text = title and description joined, used unchanged as stored",
+  "frozen_samples": {
+    "main": {
+      "file": "main_test1000_seed42.csv",
+      "sha256": "9873606a8411b4d4eec0e36599fdd306fceff90a74b42d63ecb71272f108451e",
+      "rows": 1000,
+      "status": "reproduced exactly"
+    },
+    "pilot": {
+      "file": "pilot_train48_seed42.csv",
+      "sha256": "62a7dff73b421ae656375c8953070db95fe0acb2370f4e1314c5be7ea5d5f44c",
+      "rows": 48,
+      "status": "reproduced exactly"
+    },
+    "demos": {
+      "file": "demonstrations_D1_D10_seed42.csv",
+      "sha256": "1f3cb031e53618cf5adb647858a26ced59823cf2572f5f7be985e405ae51bd88",
+      "rows": 10,
+      "status": "reproduced exactly"
+    },
+    "rules": {
+      "seed": 42,
+      "generator": "numpy.random.default_rng(SEED), fresh for each set; classes in label order 0..3; rng.choice without replacement from the sorted row-ID pool; IDs sorted within each class",
+      "main": "test split, 250 per class",
+      "pilot": "train split, 12 per class",
+      "demos": "test rows not in the main sample with <= 32 WordPieces (incl. [CLS]/[SEP]); 2 per class (D1-D8, class order), then 2 more from the remaining candidates of any class (D9-D10, row-ID order)",
+      "demo_token_limit_used": 32,
+      "demo_token_limit_raised": false,
+      "demo_candidates_per_class": {
+        "0": 145,
+        "1": 52,
+        "2": 72,
+        "3": 143
+      },
+      "worked_example": "shortest of D1-D10 by WordPiece count, ties -> lowest row ID"
+    },
+    "worked_example": {
+      "demo_id": "D1",
+      "sentence_id": "ag_test_000497",
+      "row_id": 497,
+      "wordpiece_tokens": 27
+    }
+  }
+}

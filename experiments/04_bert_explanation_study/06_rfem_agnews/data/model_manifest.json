@@ -1,0 +1,76 @@
+{
+  "repo": "textattack/bert-base-uncased-ag-news",
+  "revision": "fe417ad660b1657142f66353a184dc0c7e6d2e48",
+  "hub_resolved_sha": "fe417ad660b1657142f66353a184dc0c7e6d2e48",
+  "downloaded_utc": "2026-11-02T14:06:53.393331+00:00",
+  "cache_path": "__HOME__\\.cache\\huggingface\\hub\\models--textattack--bert-base-uncased-ag-news\\snapshots\\fe417ad660b1657142f66353a184dc0c7e6d2e48",
+  "cache_symlinks_supported": false,
+  "verified_against_hub": {
+    "config.json": {
+      "hub_git_blob_sha1": "9d8777c192ef0f5cef44c557592cadd604446f6b",
+      "matches": true
+    },
+    "pytorch_model.bin": {
+      "hub_lfs_sha256": "231dd57bd3f926a6b5beef4daf3c3d084f3958fd25e216bc5cc0e2f4f9ef280c",
+      "matches": true
+    },
+    "vocab.txt": {
+      "hub_git_blob_sha1": "fb140275c155a9c7c5a3b3e0e77a9e839594a938",
+      "matches": true
+    },
+    "tokenizer_config.json": {
+      "hub_git_blob_sha1": "e5c73d8a50df1f56fb5b0b8002d7cf4010afdccb",
+      "matches": true
+    },
+    "special_tokens_map.json": {
+      "hub_git_blob_sha1": "e7b0375001f109a6b8873d756ad4f7bbb15fbaa5",
+      "matches": true
+    },
+    "README.md": {
+      "hub_git_blob_sha1": "9004e233521699b5a24f22c611b62243135d3523",
+      "matches": true
+    },
+    "train_args.json": {
+      "hub_git_blob_sha1": "bf7bf31ef2b57e20c1418fb75379764aab4a8c68",
+      "matches": true
+    },
+    "log.txt": {
+      "hub_git_blob_sha1": "8d336fc384f49950fb2f2ef7d72da3d02bb6048f",
+      "matches": true
+    }
+  },
+  "files": {
+    "config.json": {
+      "sha256": "4d73be42bfe85788a5b1a4028975b403955e9854e9a35c11855a7674b445dc9b",
+      "bytes": 706
+    },
+    "pytorch_model.bin": {
+      "sha256": "231dd57bd3f926a6b5beef4daf3c3d084f3958fd25e216bc5cc0e2f4f9ef280c",
+      "bytes": 437991539
+    },
+    "vocab.txt": {
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "bytes": 231508
+    },
+    "tokenizer_config.json": {
+      "sha256": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+      "bytes": 48
+    },
+    "special_tokens_map.json": {
+      "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "bytes": 112
+    },
+    "README.md": {
+      "sha256": "09261fd93c834e5baed0c973094586afbde2c6338715c7d5cb60273c7d33d46c",
+      "bytes": 625
+    },
+    "train_args.json": {
+      "sha256": "b8cc116b403e0f53a10deae8049769ac6fc4d98f3320307316a57d1973bc3164",
+      "bytes": 764
+    },
+    "log.txt": {
+      "sha256": "29f2a5d23e4a272dfeebe46867016270e876bfde32255b48b622ee4875d29950",
+      "bytes": 1928
+    }
+  }
+}

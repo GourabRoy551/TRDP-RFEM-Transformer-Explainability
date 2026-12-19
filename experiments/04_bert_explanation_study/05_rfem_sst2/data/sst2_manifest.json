@@ -1,0 +1,108 @@
+{
+  "repo": "stanfordnlp/sst2",
+  "revision": "8d51e7e4887a4caaa95b3fbebbf53c0490b58bbb",
+  "source_url": "https://huggingface.co/datasets/stanfordnlp/sst2",
+  "downloaded_utc": "2026-10-19T08:31:24.053512+00:00",
+  "huggingface_hub": "1.7.1",
+  "files": {
+    "train": {
+      "path": "data/train-00000-of-00001.parquet",
+      "sha256": "c7921283b75a42e685f50edecb96798607ea0fcbfd0739ee8975f22c12d55f09",
+      "rows": 67349
+    },
+    "validation": {
+      "path": "data/validation-00000-of-00001.parquet",
+      "sha256": "fb00fe008f6828f86ba2beda8415a4cf5da0c884f21c5f238c87131b5aa19529",
+      "rows": 872
+    },
+    "test": {
+      "path": "data/test-00000-of-00001.parquet",
+      "sha256": "20d27a86c0c59acb746a41a481ebb1fc71edb72d94b5ccee7f23b9041b17adcf",
+      "rows": 1821
+    }
+  },
+  "readme_sha256": "b67282cc0ee148ca5fad017275f5559095cca4252a76a4ae7688377935c862fc",
+  "label_names": {
+    "0": "negative",
+    "1": "positive",
+    "-1": "hidden (test)"
+  },
+  "notes": "Train contains phrase-level examples; test labels are hidden (-1).",
+  "pilot": {
+    "file": "pilot_train50_seed42.csv",
+    "sha256": "21ccda22e40aeebf44f2f370d46e7ff4e8774e6deeac361174b8bef5ca00d2ba",
+    "seed": 42,
+    "per_label": 25,
+    "split": "train",
+    "ids": [
+      "sst2_train_05667",
+      "sst2_train_05900",
+      "sst2_train_06247",
+      "sst2_train_08528",
+      "sst2_train_12169",
+      "sst2_train_13442",
+      "sst2_train_24817",
+      "sst2_train_29025",
+      "sst2_train_29447",
+      "sst2_train_30244",
+      "sst2_train_33616",
+      "sst2_train_34511",
+      "sst2_train_35408",
+      "sst2_train_44145",
+      "sst2_train_47017",
+      "sst2_train_48399",
+      "sst2_train_49603",
+      "sst2_train_51327",
+      "sst2_train_52154",
+      "sst2_train_52701",
+      "sst2_train_52990",
+      "sst2_train_56626",
+      "sst2_train_57816",
+      "sst2_train_62401",
+      "sst2_train_65656",
+      "sst2_train_03008",
+      "sst2_train_05220",
+      "sst2_train_08830",
+      "sst2_train_10549",
+      "sst2_train_12869",
+      "sst2_train_13209",
+      "sst2_train_22022",
+      "sst2_train_24617",
+      "sst2_train_24807",
+      "sst2_train_25066",
+      "sst2_train_27733",
+      "sst2_train_31230",
+      "sst2_train_31466",
+      "sst2_train_31693",
+      "sst2_train_33572",
+      "sst2_train_36771",
+      "sst2_train_45946",
+      "sst2_train_50000",
+      "sst2_train_50077",
+      "sst2_train_51096",
+      "sst2_train_52335",
+      "sst2_train_53529",
+      "sst2_train_61006",
+      "sst2_train_62124",
+      "sst2_train_65161"
+    ],
+    "rule": "numpy default_rng(seed) choice without replacement: label 0 then label 1"
+  },
+  "stress": {
+    "ids": [
+      "sst2_train_stress_29786",
+      "sst2_train_stress_54054",
+      "sst2_train_stress_21750"
+    ],
+    "rule": "longest WordPiece length outside the pilot"
+  },
+  "pilot_figure_ids": {
+    "ids": [
+      "sst2_train_48399",
+      "sst2_train_52701",
+      "sst2_train_65161",
+      "sst2_train_24617"
+    ],
+    "rule": "per label: the median-length row and the longest row (chosen from token counts only)"
+  }
+}

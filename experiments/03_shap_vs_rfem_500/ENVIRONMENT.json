@@ -1,0 +1,224 @@
+{
+  "created_utc": "2026-10-03T11:00:54+00:00",
+  "interpreter": {
+    "sys_executable": "__RFEM_PYTHON__",
+    "required": "__RFEM_PYTHON__",
+    "matches_required": true,
+    "python_version": "3.11.15",
+    "python_build": "3.11.15 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:12:15) [MSC v.1942 64 bit (AMD64)]"
+  },
+  "platform": {
+    "system": "Windows",
+    "release": "10",
+    "version": "10.0.26200",
+    "machine": "AMD64"
+  },
+  "packages": {
+    "torch": "2.14.0+cu126",
+    "torchvision": "0.29.0+cu126",
+    "transformers": "5.4.0",
+    "tokenizers": "0.22.2",
+    "huggingface_hub": "1.7.1",
+    "safetensors": "0.7.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pillow": "11.3.0",
+    "matplotlib": "3.10.9",
+    "pandas": "2.3.2",
+    "scikit-learn": "1.9.0",
+    "scikit-image": "0.26.0",
+    "shap": "0.51.0",
+    "pytest": "9.0.3"
+  },
+  "cuda": {
+    "available": true,
+    "torch_cuda_version": "12.6",
+    "cudnn_version": 91002,
+    "device_count": 1,
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "compute_capability": "8.9",
+    "total_memory_gb": 8.0
+  },
+  "nvidia_smi": {
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "driver_version": "610.62",
+    "memory_total": "8188 MiB"
+  },
+  "offline": {
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "local_files_only_everywhere": true,
+    "downloads_attempted": false
+  },
+  "model_checks": {
+    "bert": {
+      "ok": true,
+      "repo": "textattack/bert-base-uncased-SST-2",
+      "tokenizer_class": "transformers.models.bert.tokenization_bert.BertTokenizer",
+      "tokenizer_mro": [
+        "BertTokenizer",
+        "TokenizersBackend",
+        "PreTrainedTokenizerBase"
+      ],
+      "model_class": "BertForSequenceClassification",
+      "attn_implementation": "eager",
+      "num_hidden_layers": 12,
+      "num_attention_heads": 12,
+      "id2label": {
+        "0": "LABEL_0",
+        "1": "LABEL_1"
+      },
+      "attentions_returned": true,
+      "attentions_count": 12,
+      "attention_shape": [
+        1,
+        12,
+        16,
+        16
+      ],
+      "s1_tokens": [
+        "[CLS]",
+        "the",
+        "film",
+        "is",
+        "a",
+        "beautiful",
+        "and",
+        "moving",
+        "portrait",
+        "of",
+        "human",
+        "res",
+        "##ili",
+        "##ence",
+        ".",
+        "[SEP]"
+      ],
+      "s1_logits": [
+        -4.193763256072998,
+        4.0526556968688965
+      ],
+      "s1_prob_pos": 0.9997379183769226,
+      "s1_prediction_index": 1,
+      "attention_row_sum_max_abs_err": 2.384185791015625e-07,
+      "resolved_files": {
+        "pytorch_model.bin": "__HOME__\\.cache\\huggingface\\hub\\models--textattack--bert-base-uncased-SST-2\\snapshots\\95f0f6f859b35c8ff0863ae3cd4e2dbc702c0ae2\\pytorch_model.bin",
+        "model.safetensors": null,
+        "config.json": "__HOME__\\.cache\\huggingface\\hub\\models--textattack--bert-base-uncased-SST-2\\snapshots\\95f0f6f859b35c8ff0863ae3cd4e2dbc702c0ae2\\config.json"
+      },
+      "local_files_only": true
+    },
+    "clip_text": {
+      "ok": true,
+      "repo": "openai/clip-vit-base-patch32",
+      "tokenizer_class": "transformers.models.clip.tokenization_clip.CLIPTokenizer",
+      "tokenizer_fast_class": "transformers.models.clip.tokenization_clip.CLIPTokenizer",
+      "clip_tokenizer_is_fast_alias": true,
+      "model_class": "CLIPTextModel",
+      "attn_implementation": "eager",
+      "num_hidden_layers": 12,
+      "num_attention_heads": 8,
+      "max_position_embeddings": 77,
+      "bos_token": "<|startoftext|>",
+      "bos_token_id": 49406,
+      "eos_token": "<|endoftext|>",
+      "eos_token_id": 49407,
+      "pad_token": "<|endoftext|>",
+      "pad_token_id": 49407,
+      "vocab_max_id_is_eos": true,
+      "attentions_returned": true,
+      "attentions_count": 12,
+      "attention_shape_padded": [
+        1,
+        8,
+        77,
+        77
+      ],
+      "s1_eos_pos_argmax": 13,
+      "s1_trimmed_length": 14,
+      "causal_upper_triangle_max_abs": 0.0,
+      "eval500_eos_rule_consistent_count": 500,
+      "eval500_eos_rule_mismatches": [],
+      "eval500_slow_fast_token_id_differences": [],
+      "shap_backend_clipmodel_loads": "CLIPModel",
+      "resolved_files": {
+        "pytorch_model.bin": "__HOME__\\.cache\\huggingface\\hub\\models--openai--clip-vit-base-patch32\\snapshots\\3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268\\pytorch_model.bin",
+        "model.safetensors": null,
+        "config.json": "__HOME__\\.cache\\huggingface\\hub\\models--openai--clip-vit-base-patch32\\snapshots\\3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268\\config.json"
+      },
+      "local_files_only": true
+    },
+    "clip_vision": {
+      "ok": true,
+      "repo": "openai/clip-vit-base-patch32",
+      "processor_class": "CLIPImageProcessor",
+      "processor": {
+        "do_resize": true,
+        "size": {
+          "shortest_edge": 224
+        },
+        "resample": 3,
+        "do_center_crop": true,
+        "crop_size": {
+          "height": 224,
+          "width": 224
+        },
+        "do_rescale": true,
+        "rescale_factor": 0.00392156862745098,
+        "do_normalize": true,
+        "image_mean": [
+          0.48145466,
+          0.4578275,
+          0.40821073
+        ],
+        "image_std": [
+          0.26862954,
+          0.26130258,
+          0.27577711
+        ],
+        "do_convert_rgb": true
+      },
+      "model_class": "CLIPVisionModel",
+      "attn_implementation": "eager",
+      "num_hidden_layers": 12,
+      "num_attention_heads": 12,
+      "image_size": 224,
+      "patch_size": 32,
+      "first_image_id": "COCO_000000177489",
+      "pixel_values_shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "attentions_returned": true,
+      "attentions_count": 12,
+      "attention_shape": [
+        1,
+        12,
+        50,
+        50
+      ],
+      "gpu_forward": {
+        "available": true,
+        "default_allow_tf32": {
+          "cuda_matmul": false,
+          "cudnn": true
+        },
+        "attention_cpu_gpu_max_abs_diff_tf32_default": 0.0018003582954406738,
+        "attention_cpu_gpu_max_abs_diff_tf32_disabled": 7.241964340209961e-06,
+        "cpu_rerun_max_abs_diff": 0.0,
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU"
+      },
+      "shap_backend_projection_model_loads": "CLIPVisionModelWithProjection",
+      "local_files_only": true
+    }
+  },
+  "notes": [
+    "transformers 5.x: requesting output_attentions=True selects the eager attention implementation automatically; RFEM code must assert attn_implementation == 'eager' and attentions is not None.",
+    "transformers 5.x: BertTokenizer and CLIPTokenizer are tokenizers-backed classes (the slow/fast split of 4.x no longer exists), so TRDP1 (CLIPTokenizer) and the SHAP CLIP backend (CLIPTokenizerFast) resolve to the same implementation.",
+    "TRDP1 scripts were written for a Python 3.12 venv with unspecified package versions (context.md §13); this environment differs, so TRDP1 parity must be re-established numerically in Prompt 02.",
+    "torch default has cudnn.allow_tf32=True: the CLIP vision patch-embedding convolution then runs in TF32 and GPU attentions differ from CPU by ~1e-3, enough to flip K-sigma threshold decisions. RFEM GPU runs must set torch.backends.cudnn.allow_tf32 = torch.backends.cuda.matmul.allow_tf32 = False; CPU float32 is the reference device for TRDP1 parity (TRDP1 never moves models to GPU)."
+  ],
+  "all_model_checks_ok": true
+}

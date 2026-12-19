@@ -1,0 +1,19 @@
+dataset,method,label,median_s_per_text_gpu,how
+sst2,kernel_shap,Kernel SHAP,1.170673250046093,GPU forward (50-text median) + median Kernel SHAP time (GPU coalition scoring)
+sst2,norm_weighted,Norm-weighted attention,0.0102565499837509,GPU forward (50-text median) + saved median readout
+sst2,raw_attention,Raw attention,0.0089106500381603,GPU forward (50-text median) + saved median readout
+sst2,meghna_rfem,Meghna's RFEM,0.0139791000110562,saved: own GPU forward + readout
+sst2,attention_rollout,Standard rollout,0.009377900045365,GPU forward (50-text median) + saved median readout
+sst2,rfem_K0.0,Our RFEM (K = 0),0.0130439500790088,GPU forward (50-text median) + saved median readout
+sst2,abslrp,absLRP,0.5697175500099547,"Synchronized GPU forward + explanation, full run; per-operation audits included"
+sst2,abslrp_target,absLRP target only,0.2981610499555245,"Synchronized GPU forward + explanation, full run; per-operation audits included"
+sst2,grad_x_input,Gradient x Input,0.0314437000197358,"Synchronized GPU forward + explanation, full run; per-operation audits included"
+agnews,kernel_shap,Kernel SHAP,2.9973625500279013,GPU forward (50-text median) + median Kernel SHAP time (GPU coalition scoring)
+agnews,norm_weighted,Norm-weighted attention,0.0101220000069587,GPU forward (50-text median) + saved median readout
+agnews,raw_attention,Raw attention,0.0081721499445847,GPU forward (50-text median) + saved median readout
+agnews,meghna_rfem,Meghna's RFEM,0.0193849499337375,saved: own GPU forward + readout
+agnews,attention_rollout,Standard rollout,0.00908614997752,GPU forward (50-text median) + saved median readout
+agnews,rfem_K0.0,Our RFEM (K = 0),0.0164259000448509,GPU forward (50-text median) + saved median readout
+agnews,abslrp,absLRP,0.4202670499216765,"Synchronized GPU forward + explanation, full run; per-operation audits included"
+agnews,abslrp_target,absLRP target only,0.22831339988624674,"Synchronized GPU forward + explanation, full run; per-operation audits included"
+agnews,grad_x_input,Gradient x Input,0.0196156499441713,"Synchronized GPU forward + explanation, full run; per-operation audits included"

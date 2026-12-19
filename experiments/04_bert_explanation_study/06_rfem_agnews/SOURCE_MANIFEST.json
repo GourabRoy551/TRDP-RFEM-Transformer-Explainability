@@ -1,0 +1,31 @@
+[
+  {
+    "original": "__WORK__/RFEM_BERT_explanation_study/bert_rfem_from_zero/01_our_rfem/source/rfem_pipeline.py",
+    "copy": "01_our_rfem\\source\\rfem_pipeline.py",
+    "sha256": "F10EA65DB90C9672EB2E53DE9A6ED0A535150362912818013801C1E049293356",
+    "sst2_manifest_sha256": "F10EA65DB90C9672EB2E53DE9A6ED0A535150362912818013801C1E049293356",
+    "identical": true,
+    "verified": "byte copy; SHA-256 equal to bert_rfem_from_zero/SOURCE_MANIFEST.json"
+  },
+  {
+    "original": "__WORK__/RFEM_BERT_explanation_study/bert_rfem_from_zero/02_meghna_rfem/source/rfem_bert_functions.py",
+    "copy": "02_meghna_rfem\\source\\rfem_bert_functions.py",
+    "sha256": "CD134EDB1CDBFF8894BE4E992F4FBDB1368A5C223E6C368AF09AAABA5EFBE358",
+    "sst2_manifest_sha256": "CD134EDB1CDBFF8894BE4E992F4FBDB1368A5C223E6C368AF09AAABA5EFBE358",
+    "identical": true,
+    "verified": "byte copy; SHA-256 equal to bert_rfem_from_zero/SOURCE_MANIFEST.json"
+  },
+  {
+    "original": "__WORK__/RFEM_BERT_explanation_study/bert_rfem_from_zero/shared_code/rfem_shared.py",
+    "copy": "shared_code\\rfem_shared_agnews.py",
+    "sha256_of_sst2_original": "0D0EB5B079368ED1DD6BA513C69308F1D0A8DD1D3AB0ED8CB646AA4C54ACE0C6",
+    "identical": false,
+    "note": "copied, then AG-News-specific edits marked \"AG NEWS CHANGE\"; full diff in shared_code/rfem_shared_agnews.diff; every change listed in CHANGES_FROM_SST2.md"
+  },
+  {
+    "original": "__WORK__/RFEM_BERT_explanation_study/src/run_simple_comparison.py",
+    "copy": null,
+    "sha256": "91BA1F63A7F4F56001B13E81C1327E4B18ECFD65E647AD848721A63C8F1F6345",
+    "note": "TRDP2 figure functions; read in place (outside the SST-2 project) by 02_meghna_rfem_agnews.ipynb with a SHA-256 check, as in SST-2"
+  }
+]

@@ -1,0 +1,11 @@
+demo_id,row_id,sentence_id,label,text,wordpiece_tokens,n_words,class_name
+D1,497,ag_test_000497,0,Serb denies siege terror charges A Bosnian Serb general accused of organising the siege of Sarajevo pleads not guilty to war crimes charges.,27,23,World
+D2,5953,ag_test_005953,0,"Still under fire, US troops shifting to relief effort US forces in Fallujah offer food and first aid as they face scattered pockets of guerrilla resistance.",32,26,World
+D3,2900,ag_test_002900,1,"British Grand Prix gets axed The British Grand Prix has been dropped from the provisional calendar of Formula One races for next year, media reports said yesterday.",32,27,Sports
+D4,7571,ag_test_007571,1,Skier Tests Positive Olympic silver medalist Hans Knauss tests positive for the steroid nandrolone after a World Cup race last month.,29,21,Sports
+D5,575,ag_test_000575,2,"Poultry Stocks See Mixed Recovery Despite a weak third-quarter earnings report that sent its shares plunging 24 percent Tuesday, poultry producer Sanderson Farms Inc.",31,25,Business
+D6,5176,ag_test_005176,2,"Red Robin Perched Higher The company beats third-quarter estimates and raises yearly guidance, but Wall Street doesn't seem to care.",28,22,Business
+D7,509,ag_test_000509,3,"Vonage Calls on Linksys for VoIP Linksys will provide broadband-to-phone adapters and, eventually, Wi-Fi equipment.",31,18,Sci/Tech
+D8,3689,ag_test_003689,3,"Will your phone become your credit card? Motorola is working with MasterCard to introduce a ""lifestyle changing"" credit card phone by year's end.",32,24,Sci/Tech
+D9,5409,ag_test_005409,3,Verizon brings top-speed DSL to 16 more areas DSL at 3mbps debuts in areas within company's existing footprint.,31,20,Sci/Tech
+D10,5602,ag_test_005602,2,Donors seek clarity on PA finances Donors to the Palestinians are asking  whether the change of leadership can let more light into Palestinian finances.,27,24,Business

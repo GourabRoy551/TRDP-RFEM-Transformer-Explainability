@@ -1,0 +1,2 @@
+image_id,box_id,target_object,x0,y0,x1,y1,status,note
+COCO_000000556498,1,street lamp post with street-name signs,243.00,83.00,508.00,480.00,draft,manual draft from the original image (no COCO instance annotation exists); lamp head + post + both street signs; brick house and tree are context

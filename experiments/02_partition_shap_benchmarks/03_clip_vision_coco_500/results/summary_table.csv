@@ -1,0 +1,6 @@
+Metric,CLIP Vision
+Deletion AUC ↓,0.7223109007264886
+Insertion AUC ↑,0.871252603081112
+AOPC ↑,0.18373067365586757
+"Pointing/Localization Accuracy, 15 px ↑",0.736
+"Pointing Accuracy, strict 0 px ↑",0.692

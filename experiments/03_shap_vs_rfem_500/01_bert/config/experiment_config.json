@@ -1,0 +1,47 @@
+{
+  "experiment": "bert_rfem_500",
+  "created_utc": "2026-10-03T11:03:39+00:00",
+  "baseline_mode": "literal_trdp1",
+  "k_values": [
+    0.0,
+    0.3,
+    0.5,
+    1.0
+  ],
+  "k_selection": "none: all four K values are computed and reported; no best K is selected",
+  "adapter": "bert",
+  "filter_behavior": "binary_indicator",
+  "stats_region": "full_matrix",
+  "readout": "row 0 ([CLS]) of A_rfem(K), all T columns kept",
+  "layers": 12,
+  "heads": 12,
+  "model": {
+    "name_or_path": "textattack/bert-base-uncased-SST-2",
+    "revision": "95f0f6f859b35c8ff0863ae3cd4e2dbc702c0ae2",
+    "local_files_only": true,
+    "attn_implementation": "eager",
+    "frozen": true
+  },
+  "trdp1_reference": {
+    "script": "__TRDP1__/rfem_pipeline.py",
+    "snapshot": "references/trdp1_snapshot/rfem_pipeline.py",
+    "sha256": "f10ea65db90c9672eb2e53de9a6ed0a535150362912818013801c1e049293356"
+  },
+  "spec_lock": {
+    "path": "SPEC_LOCK.json",
+    "sha256": "3d8d365f2eb952587c4f4f0e7783097db3717a4d3540b360e4ba4a91f2bf1a26"
+  },
+  "input": {
+    "local_copy": "data/evaluation_500.csv",
+    "sha256": "61163db6cef66452b90b74cbe0c20b40bd62acf78f3d27d41e7298b630cd25ac",
+    "manifest": "data/input_manifest.json"
+  },
+  "tie_breaking": "TRDP1 defines no ranking. Locked: stable sort by descending score, ties by ascending original index (word position for text, patch index 0..48 row-major for vision). RFEM scores are >= 0, so this equals the SHAP evaluators' |value|-descending, position-ascending rule.",
+  "empty_map": "a map is empty iff every ranked unit (content word / patch) has score exactly 0.0; empty maps are flagged and their index-order ranking is not a meaningful RFEM ranking",
+  "numerics": {
+    "dtype": "float32",
+    "reference_device": "cpu",
+    "gpu_allow_tf32": false
+  },
+  "checkpoint_interval": 25
+}
